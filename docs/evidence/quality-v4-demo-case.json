@@ -1,0 +1,2203 @@
+{
+  "id": "06df8a5f-db51-459c-a392-1deb3f4d1d73",
+  "title": "Case 001 — Overtime Payment Discrepancy",
+  "status": "active",
+  "synthetic": true,
+  "created": "2026-11-18T18:30:47.037Z",
+  "revision": "53e1fb5e-5efe-4f09-9696-cf268f53e800",
+  "documents": [
+    {
+      "id": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+      "name": "employee-complaint.txt",
+      "type": "txt",
+      "anchors": [
+        {
+          "id": "3ac98b2c-510d-46f8-9522-a7f07c7665e6",
+          "text": "Synthetic demonstration record. All people and organizations are fictional.",
+          "start": 0,
+          "end": 75
+        },
+        {
+          "id": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0",
+          "text": "On 2026-10-08, Avery Rowan reported that 35 overtime hours were worked in September 2026, but only 15 were paid.",
+          "start": 76,
+          "end": 188
+        },
+        {
+          "id": "7b330c7a-2615-4c1e-80cb-f65074f3911c",
+          "text": "The employee states that verbal approval was given. This allegation requires verification.",
+          "start": 189,
+          "end": 279
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+      "name": "employment-agreement.txt",
+      "type": "txt",
+      "anchors": [
+        {
+          "id": "d4c19c94-0b26-45f9-8810-c0610d3a13c2",
+          "text": "Synthetic employment agreement: Avery Rowan, employee CW-104, at Northline Studio (fictional).",
+          "start": 0,
+          "end": 94
+        },
+        {
+          "id": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb",
+          "text": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule.",
+          "start": 95,
+          "end": 236
+        },
+        {
+          "id": "4b733f37-d24e-401c-a712-f3bf1b1fab39",
+          "text": "Signed 2026-01-12. The rate schedule is not included.",
+          "start": 237,
+          "end": 290
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+      "name": "overtime-policy.txt",
+      "type": "txt",
+      "anchors": [
+        {
+          "id": "a574646d-bfc8-4a2b-8517-6ab86b29c86e",
+          "text": "Synthetic Northline Studio policy.",
+          "start": 0,
+          "end": 34
+        },
+        {
+          "id": "aee367df-99d1-4ec1-85aa-fed0ffc5d989",
+          "text": "Overtime policy: prior written approval is required for overtime processing. Verbal approval alone may require retrospective written confirmation.",
+          "start": 35,
+          "end": 181
+        },
+        {
+          "id": "24e023a8-f8a6-4226-ab35-7db7369528a9",
+          "text": "Effective 2026-01-01. No statutory conclusion is made by this policy.",
+          "start": 182,
+          "end": 251
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+      "name": "timesheet.csv",
+      "type": "csv",
+      "anchors": [
+        {
+          "id": "97df74e6-97f3-455e-83fe-142018474e25",
+          "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-08\",\"overtime_hours\":\"12.5\"}",
+          "sourceText": "timesheet,CW-104,2026-09,2026-09-08,12.5\n",
+          "row": 2,
+          "start": 51,
+          "end": 92
+        },
+        {
+          "id": "7bd159db-3255-4e66-90fc-2870d2b31c17",
+          "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-17\",\"overtime_hours\":\"10\"}",
+          "sourceText": "timesheet,CW-104,2026-09,2026-09-17,10\n",
+          "row": 3,
+          "start": 92,
+          "end": 131
+        },
+        {
+          "id": "44cf246d-9dd8-43be-bbb5-ed97532e1a14",
+          "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-25\",\"overtime_hours\":\"12.5\"}",
+          "sourceText": "timesheet,CW-104,2026-09,2026-09-25,12.5",
+          "row": 4,
+          "start": 131,
+          "end": 171
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "3d924977-2462-4536-8570-0157fa1d3c54",
+      "name": "payroll.csv",
+      "type": "csv",
+      "anchors": [
+        {
+          "id": "2dc3755a-8e6c-4446-8618-cb355702d8d2",
+          "text": "{\"record_type\":\"payroll\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-30\",\"overtime_hours\":\"15\"}",
+          "sourceText": "payroll,CW-104,2026-09,2026-09-30,15",
+          "row": 2,
+          "start": 51,
+          "end": 87
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+      "name": "manager-response.txt",
+      "type": "txt",
+      "anchors": [
+        {
+          "id": "1fc81636-3f15-4c8e-b0e1-bdff196df9b0",
+          "text": "Synthetic manager response.",
+          "start": 0,
+          "end": 27
+        },
+        {
+          "id": "6d825800-5871-462e-b72f-89783d0b8642",
+          "text": "On 2026-10-10, the manager stated: I recall discussing overtime, but written approval is not in the supplied file.",
+          "start": 28,
+          "end": 142
+        },
+        {
+          "id": "de932db0-7c8e-4e3c-8e31-089a41a42d0a",
+          "text": "This may explain the approval discrepancy; request the approval record and the applicable rate schedule.",
+          "start": 143,
+          "end": 247
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "f2602d90-615f-468e-b862-ac6b6e4e745c",
+      "originKey": "[\"HR\",\"Overtime statement for review\",[{\"documentId\":\"87ea78f7-d9e0-41eb-9d7e-5f3770e5b138\",\"anchorId\":\"6b007e3d-59bc-446b-a67b-4ab814f3a7f0\"}]]",
+      "title": "Overtime statement for review",
+      "body": "On 2026-10-08, Avery Rowan reported that 35 overtime hours were worked in September 2026, but only 15 were paid.",
+      "domain": "HR",
+      "kind": "documentary",
+      "references": [
+        {
+          "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+          "anchorId": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0"
+        }
+      ],
+      "review": "unresolved",
+      "notes": ""
+    },
+    {
+      "id": "48f00c4c-485c-47c3-82a5-d807ec932b05",
+      "originKey": "[\"Legal\",\"Overtime provision for review\",[{\"documentId\":\"e51f2031-4b82-46cd-a23e-e0b34dcfbbd8\",\"anchorId\":\"2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb\"}]]",
+      "title": "Overtime provision for review",
+      "body": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule.",
+      "domain": "Legal",
+      "kind": "documentary",
+      "references": [
+        {
+          "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+          "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb"
+        }
+      ],
+      "review": "unresolved",
+      "notes": ""
+    },
+    {
+      "id": "f11f8931-a3b3-43c0-a455-ff58a26953e7",
+      "originKey": "[\"Legal\",\"Overtime provision for review\",[{\"documentId\":\"0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af\",\"anchorId\":\"aee367df-99d1-4ec1-85aa-fed0ffc5d989\"}]]",
+      "title": "Overtime provision for review",
+      "body": "Overtime policy: prior written approval is required for overtime processing. Verbal approval alone may require retrospective written confirmation.",
+      "domain": "Legal",
+      "kind": "documentary",
+      "references": [
+        {
+          "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+          "anchorId": "aee367df-99d1-4ec1-85aa-fed0ffc5d989"
+        }
+      ],
+      "review": "unresolved",
+      "notes": ""
+    },
+    {
+      "id": "0fb68941-83af-41ef-8f3a-17eee32edf0c",
+      "originKey": "[\"HR\",\"Overtime statement for review\",[{\"documentId\":\"b7a094b5-ba05-488b-96f7-6a00c274483e\",\"anchorId\":\"6d825800-5871-462e-b72f-89783d0b8642\"}]]",
+      "title": "Overtime statement for review",
+      "body": "On 2026-10-10, the manager stated: I recall discussing overtime, but written approval is not in the supplied file.",
+      "domain": "HR",
+      "kind": "documentary",
+      "references": [
+        {
+          "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+          "anchorId": "6d825800-5871-462e-b72f-89783d0b8642"
+        }
+      ],
+      "review": "unresolved",
+      "notes": ""
+    },
+    {
+      "id": "6180b442-1c7f-4513-b243-576fdce4a11a",
+      "safetyVersion": "source-review-v4",
+      "originKey": "[\"Finance\",\"Overtime reconciliation\",[{\"documentId\":\"f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4\",\"anchorId\":\"97df74e6-97f3-455e-83fe-142018474e25\"},{\"documentId\":\"f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4\",\"anchorId\":\"7bd159db-3255-4e66-90fc-2870d2b31c17\"},{\"documentId\":\"f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4\",\"anchorId\":\"44cf246d-9dd8-43be-bbb5-ed97532e1a14\"},{\"documentId\":\"3d924977-2462-4536-8570-0157fa1d3c54\",\"anchorId\":\"2dc3755a-8e6c-4446-8618-cb355702d8d2\"}]]",
+      "title": "Overtime reconciliation",
+      "body": "35 recorded − 15 paid = 20 unreconciled hours in the supplied records (CW-104, 2026-09). File completeness is not established. No payable amount calculated: applicable rate and authorization require review.",
+      "domain": "Finance",
+      "kind": "calculation",
+      "references": [
+        {
+          "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+          "anchorId": "97df74e6-97f3-455e-83fe-142018474e25"
+        },
+        {
+          "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+          "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17"
+        },
+        {
+          "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+          "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14"
+        },
+        {
+          "documentId": "3d924977-2462-4536-8570-0157fa1d3c54",
+          "anchorId": "2dc3755a-8e6c-4446-8618-cb355702d8d2"
+        }
+      ],
+      "review": "unresolved",
+      "notes": ""
+    },
+    {
+      "id": "c4802d72-8aac-452b-ba5e-78fd6bc65498",
+      "originKey": "[\"Connected\",\"Cross-domain review question\",[{\"documentId\":\"f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4\",\"anchorId\":\"97df74e6-97f3-455e-83fe-142018474e25\"},{\"documentId\":\"f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4\",\"anchorId\":\"7bd159db-3255-4e66-90fc-2870d2b31c17\"},{\"documentId\":\"f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4\",\"anchorId\":\"44cf246d-9dd8-43be-bbb5-ed97532e1a14\"},{\"documentId\":\"3d924977-2462-4536-8570-0157fa1d3c54\",\"anchorId\":\"2dc3755a-8e6c-4446-8618-cb355702d8d2\"},{\"documentId\":\"87ea78f7-d9e0-41eb-9d7e-5f3770e5b138\",\"anchorId\":\"6b007e3d-59bc-446b-a67b-4ab814f3a7f0\"},{\"documentId\":\"b7a094b5-ba05-488b-96f7-6a00c274483e\",\"anchorId\":\"6d825800-5871-462e-b72f-89783d0b8642\"},{\"documentId\":\"e51f2031-4b82-46cd-a23e-e0b34dcfbbd8\",\"anchorId\":\"2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb\"},{\"documentId\":\"0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af\",\"anchorId\":\"aee367df-99d1-4ec1-85aa-fed0ffc5d989\"}]]",
+      "title": "Cross-domain review question",
+      "body": "Compare the overtime statement and provisions with the 20-hour reconciliation difference. Documentary co-occurrence suggests a review question; identity, scope, approval and applicable terms still require confirmation.",
+      "domain": "Connected",
+      "kind": "documentary",
+      "references": [
+        {
+          "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+          "anchorId": "97df74e6-97f3-455e-83fe-142018474e25"
+        },
+        {
+          "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+          "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17"
+        },
+        {
+          "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+          "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14"
+        },
+        {
+          "documentId": "3d924977-2462-4536-8570-0157fa1d3c54",
+          "anchorId": "2dc3755a-8e6c-4446-8618-cb355702d8d2"
+        },
+        {
+          "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+          "anchorId": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0"
+        },
+        {
+          "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+          "anchorId": "6d825800-5871-462e-b72f-89783d0b8642"
+        },
+        {
+          "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+          "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb"
+        },
+        {
+          "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+          "anchorId": "aee367df-99d1-4ec1-85aa-fed0ffc5d989"
+        }
+      ],
+      "review": "unresolved",
+      "notes": ""
+    }
+  ],
+  "events": [
+    {
+      "id": "a66a55fb-a0c5-4220-bd8c-5592a8fdf976",
+      "originDate": "2026-01-01",
+      "date": "2026-01-01",
+      "title": "Effective 2026-01-01. No statutory conclusion is made by this policy.",
+      "reference": {
+        "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+        "anchorId": "24e023a8-f8a6-4226-ab35-7db7369528a9"
+      },
+      "review": "unresolved"
+    },
+    {
+      "id": "4bda6458-a434-4ad3-bb8a-f7207380f715",
+      "originDate": "2026-01-12",
+      "date": "2026-01-12",
+      "title": "Signed 2026-01-12. The rate schedule is not included.",
+      "reference": {
+        "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+        "anchorId": "4b733f37-d24e-401c-a712-f3bf1b1fab39"
+      },
+      "review": "unresolved"
+    },
+    {
+      "id": "c1923f8f-6ea8-41b7-96f5-322c38636bdf",
+      "originDate": "2026-09-08",
+      "date": "2026-09-08",
+      "title": "Timesheet recorded 12.5 overtime hours for CW-104.",
+      "reference": {
+        "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+        "anchorId": "97df74e6-97f3-455e-83fe-142018474e25"
+      },
+      "review": "unresolved"
+    },
+    {
+      "id": "5cd73f79-0005-47ce-9947-d3a305bb95d8",
+      "originDate": "2026-09-17",
+      "date": "2026-09-17",
+      "title": "Timesheet recorded 10 overtime hours for CW-104.",
+      "reference": {
+        "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+        "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17"
+      },
+      "review": "unresolved"
+    },
+    {
+      "id": "44b9b2bd-9a28-4f15-896a-78f79980063d",
+      "originDate": "2026-09-25",
+      "date": "2026-09-25",
+      "title": "Timesheet recorded 12.5 overtime hours for CW-104.",
+      "reference": {
+        "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+        "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14"
+      },
+      "review": "unresolved"
+    },
+    {
+      "id": "0f852799-1eaf-4f0d-9f30-29845bbf74f6",
+      "originDate": "2026-09-30",
+      "date": "2026-09-30",
+      "title": "Payroll paid 15 overtime hours for CW-104.",
+      "reference": {
+        "documentId": "3d924977-2462-4536-8570-0157fa1d3c54",
+        "anchorId": "2dc3755a-8e6c-4446-8618-cb355702d8d2"
+      },
+      "review": "unresolved"
+    },
+    {
+      "id": "1a2fb1d8-4bef-4257-98af-584d81cfe011",
+      "originDate": "2026-10-08",
+      "date": "2026-10-08",
+      "title": "On 2026-10-08, Avery Rowan reported that 35 overtime hours were worked in September 2026, but only 15 were paid.",
+      "reference": {
+        "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+        "anchorId": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0"
+      },
+      "review": "unresolved"
+    },
+    {
+      "id": "d6138ff0-91a5-4001-be3c-0cf2ce4229f8",
+      "originDate": "2026-10-10",
+      "date": "2026-10-10",
+      "title": "On 2026-10-10, the manager stated: I recall discussing overtime, but written approval is not in the supplied file.",
+      "reference": {
+        "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+        "anchorId": "6d825800-5871-462e-b72f-89783d0b8642"
+      },
+      "review": "unresolved"
+    }
+  ],
+  "reconciliation": [
+    {
+      "status": "calculated",
+      "employee": "CW-104",
+      "period": "2026-09",
+      "recorded": "35",
+      "paid": "15",
+      "difference": "20",
+      "references": [
+        {
+          "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+          "anchorId": "97df74e6-97f3-455e-83fe-142018474e25"
+        },
+        {
+          "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+          "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17"
+        },
+        {
+          "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+          "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14"
+        },
+        {
+          "documentId": "3d924977-2462-4536-8570-0157fa1d3c54",
+          "anchorId": "2dc3755a-8e6c-4446-8618-cb355702d8d2"
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "activity": [
+    {
+      "date": "2026-11-19T08:53:42.889Z",
+      "text": "Local intelligence: partial; 6 document extractions"
+    },
+    {
+      "date": "2026-11-19T08:53:26.155Z",
+      "text": "Completed deterministic evidence analysis"
+    },
+    {
+      "date": "2026-11-19T08:45:44.471Z",
+      "text": "Local intelligence: partial; 6 document extractions"
+    },
+    {
+      "date": "2026-11-19T08:44:55.320Z",
+      "text": "Completed deterministic evidence analysis"
+    },
+    {
+      "date": "2026-11-18T23:59:49.032Z",
+      "text": "Local intelligence: partial; 6 document extractions"
+    },
+    {
+      "date": "2026-11-18T23:57:47.184Z",
+      "text": "Local intelligence: partial; 6 document extractions"
+    },
+    {
+      "date": "2026-11-18T23:56:14.675Z",
+      "text": "Local intelligence: partial; 6 document extractions"
+    },
+    {
+      "date": "2026-11-18T18:30:59.249Z",
+      "text": "Completed deterministic evidence analysis"
+    },
+    {
+      "date": "2026-11-18T18:30:47.054Z",
+      "text": "Loaded six synthetic demonstration documents"
+    }
+  ],
+  "intelligence": {
+    "validationDiscards": [],
+    "version": "source-review-v4",
+    "generatedAt": "2026-11-19T08:53:42.889Z",
+    "status": "partial",
+    "documents": [
+      {
+        "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+        "digest": "a10821b174e0c38d109221b0bf9a75626412010710c91fa972acee28aab2b4d6",
+        "items": [
+          {
+            "anchorId": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "On 2026-10-08, Avery Rowan reported that 35 overtime hours were worked in September 2026, but only 15 were paid.",
+            "subject": "",
+            "mentions": [
+              "Avery Rowan",
+              "September 2026"
+            ],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P2",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": [
+                "Avery Rowan",
+                "September 2026"
+              ]
+            },
+            "reference": {
+              "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+              "anchorId": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0",
+              "quote": "On 2026-10-08, Avery Rowan reported that 35 overtime hours were worked in September 2026, but only 15 were paid."
+            },
+            "sourceContext": [
+              {
+                "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                "anchorId": "3ac98b2c-510d-46f8-9522-a7f07c7665e6",
+                "text": "Synthetic demonstration record. All people and organizations are fictional."
+              },
+              {
+                "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                "anchorId": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0",
+                "text": "On 2026-10-08, Avery Rowan reported that 35 overtime hours were worked in September 2026, but only 15 were paid."
+              },
+              {
+                "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                "anchorId": "7b330c7a-2615-4c1e-80cb-f65074f3911c",
+                "text": "The employee states that verbal approval was given. This allegation requires verification."
+              }
+            ],
+            "datesInContext": [
+              "2026-10-08"
+            ],
+            "sourceMentions": [
+              "Avery Rowan"
+            ],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 4,
+            "sourceRetrievedById": true
+          },
+          {
+            "anchorId": "7b330c7a-2615-4c1e-80cb-f65074f3911c",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "The employee states that verbal approval was given. This allegation requires verification.",
+            "subject": "",
+            "mentions": [
+              "Avery Rowan"
+            ],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "ec5c0e0f-c768-42a2-b18b-8aeb29f51d89",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P3",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": [
+                "Avery Rowan"
+              ]
+            },
+            "reference": {
+              "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+              "anchorId": "7b330c7a-2615-4c1e-80cb-f65074f3911c",
+              "quote": "The employee states that verbal approval was given. This allegation requires verification."
+            },
+            "sourceContext": [
+              {
+                "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                "anchorId": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0",
+                "text": "On 2026-10-08, Avery Rowan reported that 35 overtime hours were worked in September 2026, but only 15 were paid."
+              },
+              {
+                "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                "anchorId": "7b330c7a-2615-4c1e-80cb-f65074f3911c",
+                "text": "The employee states that verbal approval was given. This allegation requires verification."
+              }
+            ],
+            "datesInContext": [
+              "2026-10-08"
+            ],
+            "sourceMentions": [
+              "Avery Rowan"
+            ],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 4,
+            "sourceRetrievedById": true
+          }
+        ],
+        "source": "on_device"
+      },
+      {
+        "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+        "digest": "6d79ba9ec8dcc22cebe9c88b0f1b465bb9ba09e0e64bc9ec8f7857d7c78b27c5",
+        "items": [
+          {
+            "anchorId": "d4c19c94-0b26-45f9-8810-c0610d3a13c2",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "Synthetic employment agreement: Avery Rowan, employee CW-104, at Northline Studio (fictional).",
+            "subject": "",
+            "mentions": [
+              "Avery Rowan",
+              "CW-104",
+              "Northline Studio"
+            ],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "4946b5f9-765f-4385-aa60-e08959cdfb67",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P1",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": [
+                "Avery Rowan",
+                "CW-104",
+                "Northline Studio"
+              ]
+            },
+            "reference": {
+              "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+              "anchorId": "d4c19c94-0b26-45f9-8810-c0610d3a13c2",
+              "quote": "Synthetic employment agreement: Avery Rowan, employee CW-104, at Northline Studio (fictional)."
+            },
+            "sourceContext": [
+              {
+                "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                "anchorId": "d4c19c94-0b26-45f9-8810-c0610d3a13c2",
+                "text": "Synthetic employment agreement: Avery Rowan, employee CW-104, at Northline Studio (fictional)."
+              },
+              {
+                "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb",
+                "text": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule."
+              }
+            ],
+            "datesInContext": [],
+            "sourceMentions": [
+              "Avery Rowan",
+              "CW-104",
+              "Northline Studio"
+            ],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 1,
+            "sourceRetrievedById": true
+          },
+          {
+            "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb",
+            "kind": "clause",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule.",
+            "subject": "",
+            "mentions": [],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "5c51cbdf-ad64-49c8-bd89-ba3d6f225b47",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P2",
+              "kind": "clause",
+              "domain": "HR",
+              "mentions": []
+            },
+            "reference": {
+              "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+              "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb",
+              "quote": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule."
+            },
+            "sourceContext": [
+              {
+                "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                "anchorId": "d4c19c94-0b26-45f9-8810-c0610d3a13c2",
+                "text": "Synthetic employment agreement: Avery Rowan, employee CW-104, at Northline Studio (fictional)."
+              },
+              {
+                "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb",
+                "text": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule."
+              },
+              {
+                "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                "anchorId": "4b733f37-d24e-401c-a712-f3bf1b1fab39",
+                "text": "Signed 2026-01-12. The rate schedule is not included."
+              }
+            ],
+            "datesInContext": [
+              "2026-01-12"
+            ],
+            "sourceMentions": [],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 1,
+            "sourceRetrievedById": true
+          },
+          {
+            "anchorId": "4b733f37-d24e-401c-a712-f3bf1b1fab39",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "Signed 2026-01-12. The rate schedule is not included.",
+            "subject": "",
+            "mentions": [],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "09f86c3c-9568-4671-baff-b045c78e48d0",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P3",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": []
+            },
+            "reference": {
+              "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+              "anchorId": "4b733f37-d24e-401c-a712-f3bf1b1fab39",
+              "quote": "Signed 2026-01-12. The rate schedule is not included."
+            },
+            "sourceContext": [
+              {
+                "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb",
+                "text": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule."
+              },
+              {
+                "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                "anchorId": "4b733f37-d24e-401c-a712-f3bf1b1fab39",
+                "text": "Signed 2026-01-12. The rate schedule is not included."
+              }
+            ],
+            "datesInContext": [
+              "2026-01-12"
+            ],
+            "sourceMentions": [],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 1,
+            "sourceRetrievedById": true
+          }
+        ],
+        "source": "on_device"
+      },
+      {
+        "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+        "digest": "a4cc2ba362396fd7decfd5b832c2285fc2f3008aaa810b58dfe8597945c0b800",
+        "items": [
+          {
+            "anchorId": "aee367df-99d1-4ec1-85aa-fed0ffc5d989",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "Overtime policy: prior written approval is required for overtime processing. Verbal approval alone may require retrospective written confirmation.",
+            "subject": "",
+            "mentions": [
+              "overtime"
+            ],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "6c7296d9-bfbb-4ea5-99e6-d613acd0c570",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P2",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": [
+                "overtime"
+              ]
+            },
+            "reference": {
+              "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+              "anchorId": "aee367df-99d1-4ec1-85aa-fed0ffc5d989",
+              "quote": "Overtime policy: prior written approval is required for overtime processing. Verbal approval alone may require retrospective written confirmation."
+            },
+            "sourceContext": [
+              {
+                "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                "anchorId": "a574646d-bfc8-4a2b-8517-6ab86b29c86e",
+                "text": "Synthetic Northline Studio policy."
+              },
+              {
+                "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                "anchorId": "aee367df-99d1-4ec1-85aa-fed0ffc5d989",
+                "text": "Overtime policy: prior written approval is required for overtime processing. Verbal approval alone may require retrospective written confirmation."
+              },
+              {
+                "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                "anchorId": "24e023a8-f8a6-4226-ab35-7db7369528a9",
+                "text": "Effective 2026-01-01. No statutory conclusion is made by this policy."
+              }
+            ],
+            "datesInContext": [
+              "2026-01-01"
+            ],
+            "sourceMentions": [],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 5,
+            "sourceRetrievedById": true
+          },
+          {
+            "anchorId": "24e023a8-f8a6-4226-ab35-7db7369528a9",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "Effective 2026-01-01. No statutory conclusion is made by this policy.",
+            "subject": "",
+            "mentions": [],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "19eb8514-980c-45a0-8053-df3d58b787ee",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P3",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": []
+            },
+            "reference": {
+              "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+              "anchorId": "24e023a8-f8a6-4226-ab35-7db7369528a9",
+              "quote": "Effective 2026-01-01. No statutory conclusion is made by this policy."
+            },
+            "sourceContext": [
+              {
+                "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                "anchorId": "aee367df-99d1-4ec1-85aa-fed0ffc5d989",
+                "text": "Overtime policy: prior written approval is required for overtime processing. Verbal approval alone may require retrospective written confirmation."
+              },
+              {
+                "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                "anchorId": "24e023a8-f8a6-4226-ab35-7db7369528a9",
+                "text": "Effective 2026-01-01. No statutory conclusion is made by this policy."
+              }
+            ],
+            "datesInContext": [
+              "2026-01-01"
+            ],
+            "sourceMentions": [],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 2,
+            "sourceRetrievedById": true
+          }
+        ],
+        "source": "on_device"
+      },
+      {
+        "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+        "digest": "01b09f32833b4a3a2f6c6bf409444e3b414be6ee1145721ad495c13807a00e28",
+        "items": [
+          {
+            "anchorId": "97df74e6-97f3-455e-83fe-142018474e25",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-08\",\"overtime_hours\":\"12.5\"}",
+            "subject": "",
+            "mentions": [
+              "CW-104"
+            ],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "2555b44c-f590-4c18-b6ad-ca2e16723d8d",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P1",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": [
+                "CW-104"
+              ]
+            },
+            "reference": {
+              "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+              "anchorId": "97df74e6-97f3-455e-83fe-142018474e25",
+              "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-08\",\"overtime_hours\":\"12.5\"}"
+            },
+            "sourceContext": [
+              {
+                "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                "anchorId": "97df74e6-97f3-455e-83fe-142018474e25",
+                "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-08\",\"overtime_hours\":\"12.5\"}"
+              },
+              {
+                "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17",
+                "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-17\",\"overtime_hours\":\"10\"}"
+              }
+            ],
+            "datesInContext": [
+              "2026-09-08",
+              "2026-09-17"
+            ],
+            "sourceMentions": [
+              "CW-104"
+            ],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 2,
+            "sourceRetrievedById": true
+          },
+          {
+            "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-17\",\"overtime_hours\":\"10\"}",
+            "subject": "",
+            "mentions": [
+              "CW-104"
+            ],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "88031cfa-fb10-40da-816f-f10f3a49c17b",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P2",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": [
+                "CW-104"
+              ]
+            },
+            "reference": {
+              "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+              "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17",
+              "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-17\",\"overtime_hours\":\"10\"}"
+            },
+            "sourceContext": [
+              {
+                "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                "anchorId": "97df74e6-97f3-455e-83fe-142018474e25",
+                "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-08\",\"overtime_hours\":\"12.5\"}"
+              },
+              {
+                "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17",
+                "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-17\",\"overtime_hours\":\"10\"}"
+              },
+              {
+                "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14",
+                "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-25\",\"overtime_hours\":\"12.5\"}"
+              }
+            ],
+            "datesInContext": [
+              "2026-09-08",
+              "2026-09-17",
+              "2026-09-25"
+            ],
+            "sourceMentions": [
+              "CW-104"
+            ],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 1,
+            "sourceRetrievedById": true
+          },
+          {
+            "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-25\",\"overtime_hours\":\"12.5\"}",
+            "subject": "",
+            "mentions": [
+              "CW-104"
+            ],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "e49d59fe-dfc5-42fb-bcf0-210f64d1d534",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P3",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": [
+                "CW-104"
+              ]
+            },
+            "reference": {
+              "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+              "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14",
+              "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-25\",\"overtime_hours\":\"12.5\"}"
+            },
+            "sourceContext": [
+              {
+                "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17",
+                "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-17\",\"overtime_hours\":\"10\"}"
+              },
+              {
+                "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14",
+                "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-25\",\"overtime_hours\":\"12.5\"}"
+              }
+            ],
+            "datesInContext": [
+              "2026-09-17",
+              "2026-09-25"
+            ],
+            "sourceMentions": [
+              "CW-104"
+            ],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 1,
+            "sourceRetrievedById": true
+          }
+        ],
+        "source": "on_device"
+      },
+      {
+        "documentId": "3d924977-2462-4536-8570-0157fa1d3c54",
+        "digest": "5cdbfd2520b7372e54a6225c9b68f0bdbd12449f8668cf239e97c803c95e9961",
+        "items": [
+          {
+            "anchorId": "2dc3755a-8e6c-4446-8618-cb355702d8d2",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "{\"record_type\":\"payroll\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-30\",\"overtime_hours\":\"15\"}",
+            "subject": "",
+            "mentions": [
+              "CW-104"
+            ],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "e9e75e03-b58c-48eb-9862-fd35e4f58b97",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P1",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": [
+                "CW-104"
+              ]
+            },
+            "reference": {
+              "documentId": "3d924977-2462-4536-8570-0157fa1d3c54",
+              "anchorId": "2dc3755a-8e6c-4446-8618-cb355702d8d2",
+              "quote": "{\"record_type\":\"payroll\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-30\",\"overtime_hours\":\"15\"}"
+            },
+            "sourceContext": [
+              {
+                "documentId": "3d924977-2462-4536-8570-0157fa1d3c54",
+                "anchorId": "2dc3755a-8e6c-4446-8618-cb355702d8d2",
+                "text": "{\"record_type\":\"payroll\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-30\",\"overtime_hours\":\"15\"}"
+              }
+            ],
+            "datesInContext": [
+              "2026-09-30"
+            ],
+            "sourceMentions": [
+              "CW-104"
+            ],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 2,
+            "sourceRetrievedById": true
+          }
+        ],
+        "source": "on_device"
+      },
+      {
+        "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+        "digest": "db35ee9b47d954c6a208c63a85a2c44f7ab60636a7d3fecb86e3e4de67f16bb0",
+        "items": [
+          {
+            "anchorId": "6d825800-5871-462e-b72f-89783d0b8642",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "On 2026-10-10, the manager stated: I recall discussing overtime, but written approval is not in the supplied file.",
+            "subject": "",
+            "mentions": [
+              "manager",
+              "2026-10-10"
+            ],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "71b398ff-2810-4533-98eb-58cff035816b",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P2",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": [
+                "manager",
+                "2026-10-10"
+              ]
+            },
+            "reference": {
+              "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+              "anchorId": "6d825800-5871-462e-b72f-89783d0b8642",
+              "quote": "On 2026-10-10, the manager stated: I recall discussing overtime, but written approval is not in the supplied file."
+            },
+            "sourceContext": [
+              {
+                "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                "anchorId": "1fc81636-3f15-4c8e-b0e1-bdff196df9b0",
+                "text": "Synthetic manager response."
+              },
+              {
+                "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                "anchorId": "6d825800-5871-462e-b72f-89783d0b8642",
+                "text": "On 2026-10-10, the manager stated: I recall discussing overtime, but written approval is not in the supplied file."
+              },
+              {
+                "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                "anchorId": "de932db0-7c8e-4e3c-8e31-089a41a42d0a",
+                "text": "This may explain the approval discrepancy; request the approval record and the applicable rate schedule."
+              }
+            ],
+            "datesInContext": [
+              "2026-10-10"
+            ],
+            "sourceMentions": [],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 2,
+            "sourceRetrievedById": true
+          },
+          {
+            "anchorId": "de932db0-7c8e-4e3c-8e31-089a41a42d0a",
+            "kind": "statement",
+            "domain": "HR",
+            "interpretation": "Source passage selected for review",
+            "quote": "This may explain the approval discrepancy; request the approval record and the applicable rate schedule.",
+            "subject": "",
+            "mentions": [
+              "approval record",
+              "rate schedule"
+            ],
+            "date": "",
+            "modality": "uncertain",
+            "condition": "",
+            "id": "d298da81-9a5f-4ffa-8321-f6620c0a3494",
+            "safetyVersion": "source-review-v4",
+            "modelProposal": {
+              "anchorId": "P3",
+              "kind": "statement",
+              "domain": "HR",
+              "mentions": [
+                "approval record",
+                "rate schedule"
+              ]
+            },
+            "reference": {
+              "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+              "anchorId": "de932db0-7c8e-4e3c-8e31-089a41a42d0a",
+              "quote": "This may explain the approval discrepancy; request the approval record and the applicable rate schedule."
+            },
+            "sourceContext": [
+              {
+                "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                "anchorId": "6d825800-5871-462e-b72f-89783d0b8642",
+                "text": "On 2026-10-10, the manager stated: I recall discussing overtime, but written approval is not in the supplied file."
+              },
+              {
+                "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                "anchorId": "de932db0-7c8e-4e3c-8e31-089a41a42d0a",
+                "text": "This may explain the approval discrepancy; request the approval record and the applicable rate schedule."
+              }
+            ],
+            "datesInContext": [
+              "2026-10-10"
+            ],
+            "sourceMentions": [],
+            "sourceStatus": "source-linked",
+            "contextWarnings": [
+              "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+            ],
+            "selectionCount": 1,
+            "sourceRetrievedById": true
+          }
+        ],
+        "source": "on_device"
+      }
+    ],
+    "comparisons": [
+      {
+        "id": "52b77f30-94f0-419d-91bf-190e2a70f28c",
+        "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+        "rightId": "ec5c0e0f-c768-42a2-b18b-8aeb29f51d89",
+        "relationship": "requires_clarification",
+        "explanation": "These are source passages selected for comparison; no corroboration, conflict or credibility conclusion has been established.",
+        "question": "Do these passages concern the same people, event and period, and what independent evidence is needed to assess the accounts?",
+        "review": "unresolved",
+        "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+        "safetyVersion": "source-review-v4",
+        "modelProposal": {
+          "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+          "rightId": "ec5c0e0f-c768-42a2-b18b-8aeb29f51d89",
+          "relationship": "requires_clarification",
+          "explanation": "",
+          "question": ""
+        }
+      },
+      {
+        "id": "367764c5-c893-4491-80ed-5648e64173e4",
+        "leftId": "ec5c0e0f-c768-42a2-b18b-8aeb29f51d89",
+        "rightId": "6c7296d9-bfbb-4ea5-99e6-d613acd0c570",
+        "relationship": "requires_clarification",
+        "explanation": "These are source passages selected for comparison; no corroboration, conflict or credibility conclusion has been established.",
+        "question": "Do these passages concern the same people, event and period, and what independent evidence is needed to assess the accounts?",
+        "review": "unresolved",
+        "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+        "safetyVersion": "source-review-v4",
+        "modelProposal": {
+          "leftId": "ec5c0e0f-c768-42a2-b18b-8aeb29f51d89",
+          "rightId": "6c7296d9-bfbb-4ea5-99e6-d613acd0c570",
+          "relationship": "requires_clarification",
+          "explanation": "",
+          "question": ""
+        }
+      },
+      {
+        "id": "4b18d189-3d20-4f54-8361-68c7900bc910",
+        "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+        "rightId": "4946b5f9-765f-4385-aa60-e08959cdfb67",
+        "relationship": "requires_clarification",
+        "explanation": "These are source passages selected for comparison; no corroboration, conflict or credibility conclusion has been established.",
+        "question": "Do these passages concern the same people, event and period, and what independent evidence is needed to assess the accounts?",
+        "review": "unresolved",
+        "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+        "safetyVersion": "source-review-v4",
+        "modelProposal": {
+          "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+          "rightId": "4946b5f9-765f-4385-aa60-e08959cdfb67",
+          "relationship": "requires_clarification",
+          "explanation": "",
+          "question": ""
+        }
+      },
+      {
+        "id": "bb88927a-d935-4aad-b64f-e2acb7f180cd",
+        "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+        "rightId": "5c51cbdf-ad64-49c8-bd89-ba3d6f225b47",
+        "relationship": "requires_clarification",
+        "explanation": "A contractual provision does not establish that an event occurred or that its conditions and exceptions apply.",
+        "question": "What evidence establishes whether the complete provision, its conditions, exceptions and effective dates apply to the reported event?",
+        "review": "unresolved",
+        "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+        "safetyVersion": "source-review-v4",
+        "modelProposal": {
+          "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+          "rightId": "5c51cbdf-ad64-49c8-bd89-ba3d6f225b47",
+          "relationship": "requires_clarification",
+          "explanation": "",
+          "question": ""
+        }
+      },
+      {
+        "id": "593dedd5-9947-4700-bf75-b531ea08e1be",
+        "leftId": "5c51cbdf-ad64-49c8-bd89-ba3d6f225b47",
+        "rightId": "09f86c3c-9568-4671-baff-b045c78e48d0",
+        "relationship": "requires_clarification",
+        "explanation": "A contractual provision does not establish that an event occurred or that its conditions and exceptions apply.",
+        "question": "What evidence establishes whether the complete provision, its conditions, exceptions and effective dates apply to the reported event?",
+        "review": "unresolved",
+        "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+        "safetyVersion": "source-review-v4",
+        "modelProposal": {
+          "leftId": "5c51cbdf-ad64-49c8-bd89-ba3d6f225b47",
+          "rightId": "09f86c3c-9568-4671-baff-b045c78e48d0",
+          "relationship": "requires_clarification",
+          "explanation": "",
+          "question": ""
+        }
+      },
+      {
+        "id": "4ce4ed9a-be68-43ed-ae67-7832b54546d4",
+        "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+        "rightId": "19eb8514-980c-45a0-8053-df3d58b787ee",
+        "relationship": "requires_clarification",
+        "explanation": "These are source passages selected for comparison; no corroboration, conflict or credibility conclusion has been established.",
+        "question": "Do these passages concern the same people, event and period, and what independent evidence is needed to assess the accounts?",
+        "review": "unresolved",
+        "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+        "safetyVersion": "source-review-v4",
+        "modelProposal": {
+          "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+          "rightId": "19eb8514-980c-45a0-8053-df3d58b787ee",
+          "relationship": "requires_clarification",
+          "explanation": "",
+          "question": ""
+        }
+      }
+    ],
+    "warnings": [
+      "The comparison context was limited to 12 interpretations. Additional passages require manual comparison or a focused follow-up investigation."
+    ]
+  },
+  "historicalIntelligence": [
+    {
+      "validationDiscards": [],
+      "version": "source-review-v4",
+      "generatedAt": "2026-11-19T08:45:44.471Z",
+      "status": "partial",
+      "documents": [
+        {
+          "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+          "digest": "a10821b174e0c38d109221b0bf9a75626412010710c91fa972acee28aab2b4d6",
+          "items": [
+            {
+              "anchorId": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "On 2026-10-08, Avery Rowan reported that 35 overtime hours were worked in September 2026, but only 15 were paid.",
+              "subject": "",
+              "mentions": [
+                "Avery Rowan",
+                "September 2026"
+              ],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P2",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": [
+                  "Avery Rowan",
+                  "September 2026"
+                ]
+              },
+              "reference": {
+                "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                "anchorId": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0",
+                "quote": "On 2026-10-08, Avery Rowan reported that 35 overtime hours were worked in September 2026, but only 15 were paid."
+              },
+              "sourceContext": [
+                {
+                  "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                  "anchorId": "3ac98b2c-510d-46f8-9522-a7f07c7665e6",
+                  "text": "Synthetic demonstration record. All people and organizations are fictional."
+                },
+                {
+                  "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                  "anchorId": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0",
+                  "text": "On 2026-10-08, Avery Rowan reported that 35 overtime hours were worked in September 2026, but only 15 were paid."
+                },
+                {
+                  "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                  "anchorId": "7b330c7a-2615-4c1e-80cb-f65074f3911c",
+                  "text": "The employee states that verbal approval was given. This allegation requires verification."
+                }
+              ],
+              "datesInContext": [
+                "2026-10-08"
+              ],
+              "sourceMentions": [
+                "Avery Rowan",
+                "September 2026",
+                "35 overtime hours",
+                "15 were paid",
+                "overtime hours",
+                "paid"
+              ],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 4,
+              "sourceRetrievedById": true
+            },
+            {
+              "anchorId": "7b330c7a-2615-4c1e-80cb-f65074f3911c",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "The employee states that verbal approval was given. This allegation requires verification.",
+              "subject": "",
+              "mentions": [
+                "Avery Rowan"
+              ],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "ec5c0e0f-c768-42a2-b18b-8aeb29f51d89",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P3",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": [
+                  "Avery Rowan"
+                ]
+              },
+              "reference": {
+                "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                "anchorId": "7b330c7a-2615-4c1e-80cb-f65074f3911c",
+                "quote": "The employee states that verbal approval was given. This allegation requires verification."
+              },
+              "sourceContext": [
+                {
+                  "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                  "anchorId": "6b007e3d-59bc-446b-a67b-4ab814f3a7f0",
+                  "text": "On 2026-10-08, Avery Rowan reported that 35 overtime hours were worked in September 2026, but only 15 were paid."
+                },
+                {
+                  "documentId": "87ea78f7-d9e0-41eb-9d7e-5f3770e5b138",
+                  "anchorId": "7b330c7a-2615-4c1e-80cb-f65074f3911c",
+                  "text": "The employee states that verbal approval was given. This allegation requires verification."
+                }
+              ],
+              "datesInContext": [
+                "2026-10-08"
+              ],
+              "sourceMentions": [
+                "Avery Rowan",
+                "verbal approval",
+                "The employee"
+              ],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 4,
+              "sourceRetrievedById": true
+            }
+          ],
+          "source": "on_device"
+        },
+        {
+          "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+          "digest": "6d79ba9ec8dcc22cebe9c88b0f1b465bb9ba09e0e64bc9ec8f7857d7c78b27c5",
+          "items": [
+            {
+              "anchorId": "d4c19c94-0b26-45f9-8810-c0610d3a13c2",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "Synthetic employment agreement: Avery Rowan, employee CW-104, at Northline Studio (fictional).",
+              "subject": "",
+              "mentions": [
+                "Avery Rowan",
+                "CW-104",
+                "Northline Studio"
+              ],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "4946b5f9-765f-4385-aa60-e08959cdfb67",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P1",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": [
+                  "Avery Rowan",
+                  "CW-104",
+                  "Northline Studio"
+                ]
+              },
+              "reference": {
+                "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                "anchorId": "d4c19c94-0b26-45f9-8810-c0610d3a13c2",
+                "quote": "Synthetic employment agreement: Avery Rowan, employee CW-104, at Northline Studio (fictional)."
+              },
+              "sourceContext": [
+                {
+                  "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                  "anchorId": "d4c19c94-0b26-45f9-8810-c0610d3a13c2",
+                  "text": "Synthetic employment agreement: Avery Rowan, employee CW-104, at Northline Studio (fictional)."
+                },
+                {
+                  "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                  "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb",
+                  "text": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule."
+                }
+              ],
+              "datesInContext": [],
+              "sourceMentions": [
+                "Avery Rowan",
+                "CW-104",
+                "Northline Studio"
+              ],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 1,
+              "sourceRetrievedById": true
+            },
+            {
+              "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb",
+              "kind": "clause",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule.",
+              "subject": "",
+              "mentions": [],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "5c51cbdf-ad64-49c8-bd89-ba3d6f225b47",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P2",
+                "kind": "clause",
+                "domain": "HR",
+                "mentions": []
+              },
+              "reference": {
+                "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb",
+                "quote": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule."
+              },
+              "sourceContext": [
+                {
+                  "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                  "anchorId": "d4c19c94-0b26-45f9-8810-c0610d3a13c2",
+                  "text": "Synthetic employment agreement: Avery Rowan, employee CW-104, at Northline Studio (fictional)."
+                },
+                {
+                  "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                  "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb",
+                  "text": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule."
+                },
+                {
+                  "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                  "anchorId": "4b733f37-d24e-401c-a712-f3bf1b1fab39",
+                  "text": "Signed 2026-01-12. The rate schedule is not included."
+                }
+              ],
+              "datesInContext": [
+                "2026-01-12"
+              ],
+              "sourceMentions": [],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 1,
+              "sourceRetrievedById": true
+            },
+            {
+              "anchorId": "4b733f37-d24e-401c-a712-f3bf1b1fab39",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "Signed 2026-01-12. The rate schedule is not included.",
+              "subject": "",
+              "mentions": [],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "09f86c3c-9568-4671-baff-b045c78e48d0",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P3",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": []
+              },
+              "reference": {
+                "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                "anchorId": "4b733f37-d24e-401c-a712-f3bf1b1fab39",
+                "quote": "Signed 2026-01-12. The rate schedule is not included."
+              },
+              "sourceContext": [
+                {
+                  "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                  "anchorId": "2c3e8ec7-2d00-4038-9a8d-f13b901dfcdb",
+                  "text": "Clause 8 — Overtime compensation: approved overtime is eligible for compensation. The applicable rate is defined in a separate rate schedule."
+                },
+                {
+                  "documentId": "e51f2031-4b82-46cd-a23e-e0b34dcfbbd8",
+                  "anchorId": "4b733f37-d24e-401c-a712-f3bf1b1fab39",
+                  "text": "Signed 2026-01-12. The rate schedule is not included."
+                }
+              ],
+              "datesInContext": [
+                "2026-01-12"
+              ],
+              "sourceMentions": [],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 1,
+              "sourceRetrievedById": true
+            }
+          ],
+          "source": "on_device"
+        },
+        {
+          "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+          "digest": "a4cc2ba362396fd7decfd5b832c2285fc2f3008aaa810b58dfe8597945c0b800",
+          "items": [
+            {
+              "anchorId": "aee367df-99d1-4ec1-85aa-fed0ffc5d989",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "Overtime policy: prior written approval is required for overtime processing. Verbal approval alone may require retrospective written confirmation.",
+              "subject": "",
+              "mentions": [
+                "overtime"
+              ],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "6c7296d9-bfbb-4ea5-99e6-d613acd0c570",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P2",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": [
+                  "overtime"
+                ]
+              },
+              "reference": {
+                "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                "anchorId": "aee367df-99d1-4ec1-85aa-fed0ffc5d989",
+                "quote": "Overtime policy: prior written approval is required for overtime processing. Verbal approval alone may require retrospective written confirmation."
+              },
+              "sourceContext": [
+                {
+                  "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                  "anchorId": "a574646d-bfc8-4a2b-8517-6ab86b29c86e",
+                  "text": "Synthetic Northline Studio policy."
+                },
+                {
+                  "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                  "anchorId": "aee367df-99d1-4ec1-85aa-fed0ffc5d989",
+                  "text": "Overtime policy: prior written approval is required for overtime processing. Verbal approval alone may require retrospective written confirmation."
+                },
+                {
+                  "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                  "anchorId": "24e023a8-f8a6-4226-ab35-7db7369528a9",
+                  "text": "Effective 2026-01-01. No statutory conclusion is made by this policy."
+                }
+              ],
+              "datesInContext": [
+                "2026-01-01"
+              ],
+              "sourceMentions": [
+                "overtime",
+                "written approval"
+              ],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 5,
+              "sourceRetrievedById": true
+            },
+            {
+              "anchorId": "24e023a8-f8a6-4226-ab35-7db7369528a9",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "Effective 2026-01-01. No statutory conclusion is made by this policy.",
+              "subject": "",
+              "mentions": [],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "19eb8514-980c-45a0-8053-df3d58b787ee",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P3",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": []
+              },
+              "reference": {
+                "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                "anchorId": "24e023a8-f8a6-4226-ab35-7db7369528a9",
+                "quote": "Effective 2026-01-01. No statutory conclusion is made by this policy."
+              },
+              "sourceContext": [
+                {
+                  "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                  "anchorId": "aee367df-99d1-4ec1-85aa-fed0ffc5d989",
+                  "text": "Overtime policy: prior written approval is required for overtime processing. Verbal approval alone may require retrospective written confirmation."
+                },
+                {
+                  "documentId": "0c2f1106-fc7f-4097-8d1a-3f9e18a4f2af",
+                  "anchorId": "24e023a8-f8a6-4226-ab35-7db7369528a9",
+                  "text": "Effective 2026-01-01. No statutory conclusion is made by this policy."
+                }
+              ],
+              "datesInContext": [
+                "2026-01-01"
+              ],
+              "sourceMentions": [
+                "Effective 2026-01-01"
+              ],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 2,
+              "sourceRetrievedById": true
+            }
+          ],
+          "source": "on_device"
+        },
+        {
+          "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+          "digest": "01b09f32833b4a3a2f6c6bf409444e3b414be6ee1145721ad495c13807a00e28",
+          "items": [
+            {
+              "anchorId": "97df74e6-97f3-455e-83fe-142018474e25",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-08\",\"overtime_hours\":\"12.5\"}",
+              "subject": "",
+              "mentions": [
+                "CW-104"
+              ],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "2555b44c-f590-4c18-b6ad-ca2e16723d8d",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P1",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": [
+                  "CW-104"
+                ]
+              },
+              "reference": {
+                "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                "anchorId": "97df74e6-97f3-455e-83fe-142018474e25",
+                "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-08\",\"overtime_hours\":\"12.5\"}"
+              },
+              "sourceContext": [
+                {
+                  "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                  "anchorId": "97df74e6-97f3-455e-83fe-142018474e25",
+                  "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-08\",\"overtime_hours\":\"12.5\"}"
+                },
+                {
+                  "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                  "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17",
+                  "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-17\",\"overtime_hours\":\"10\"}"
+                }
+              ],
+              "datesInContext": [
+                "2026-09-08",
+                "2026-09-17"
+              ],
+              "sourceMentions": [
+                "CW-104"
+              ],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 2,
+              "sourceRetrievedById": true
+            },
+            {
+              "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-17\",\"overtime_hours\":\"10\"}",
+              "subject": "",
+              "mentions": [
+                "CW-104"
+              ],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "88031cfa-fb10-40da-816f-f10f3a49c17b",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P2",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": [
+                  "CW-104"
+                ]
+              },
+              "reference": {
+                "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17",
+                "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-17\",\"overtime_hours\":\"10\"}"
+              },
+              "sourceContext": [
+                {
+                  "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                  "anchorId": "97df74e6-97f3-455e-83fe-142018474e25",
+                  "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-08\",\"overtime_hours\":\"12.5\"}"
+                },
+                {
+                  "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                  "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17",
+                  "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-17\",\"overtime_hours\":\"10\"}"
+                },
+                {
+                  "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                  "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14",
+                  "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-25\",\"overtime_hours\":\"12.5\"}"
+                }
+              ],
+              "datesInContext": [
+                "2026-09-08",
+                "2026-09-17",
+                "2026-09-25"
+              ],
+              "sourceMentions": [
+                "CW-104"
+              ],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 1,
+              "sourceRetrievedById": true
+            },
+            {
+              "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-25\",\"overtime_hours\":\"12.5\"}",
+              "subject": "",
+              "mentions": [
+                "CW-104"
+              ],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "e49d59fe-dfc5-42fb-bcf0-210f64d1d534",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P3",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": [
+                  "CW-104"
+                ]
+              },
+              "reference": {
+                "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14",
+                "quote": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-25\",\"overtime_hours\":\"12.5\"}"
+              },
+              "sourceContext": [
+                {
+                  "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                  "anchorId": "7bd159db-3255-4e66-90fc-2870d2b31c17",
+                  "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-17\",\"overtime_hours\":\"10\"}"
+                },
+                {
+                  "documentId": "f5f49fe4-4f66-4dbc-a368-e5e6f90d29a4",
+                  "anchorId": "44cf246d-9dd8-43be-bbb5-ed97532e1a14",
+                  "text": "{\"record_type\":\"timesheet\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-25\",\"overtime_hours\":\"12.5\"}"
+                }
+              ],
+              "datesInContext": [
+                "2026-09-17",
+                "2026-09-25"
+              ],
+              "sourceMentions": [
+                "CW-104"
+              ],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 1,
+              "sourceRetrievedById": true
+            }
+          ],
+          "source": "on_device"
+        },
+        {
+          "documentId": "3d924977-2462-4536-8570-0157fa1d3c54",
+          "digest": "5cdbfd2520b7372e54a6225c9b68f0bdbd12449f8668cf239e97c803c95e9961",
+          "items": [
+            {
+              "anchorId": "2dc3755a-8e6c-4446-8618-cb355702d8d2",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "{\"record_type\":\"payroll\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-30\",\"overtime_hours\":\"15\"}",
+              "subject": "",
+              "mentions": [
+                "CW-104"
+              ],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "e9e75e03-b58c-48eb-9862-fd35e4f58b97",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P1",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": [
+                  "CW-104"
+                ]
+              },
+              "reference": {
+                "documentId": "3d924977-2462-4536-8570-0157fa1d3c54",
+                "anchorId": "2dc3755a-8e6c-4446-8618-cb355702d8d2",
+                "quote": "{\"record_type\":\"payroll\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-30\",\"overtime_hours\":\"15\"}"
+              },
+              "sourceContext": [
+                {
+                  "documentId": "3d924977-2462-4536-8570-0157fa1d3c54",
+                  "anchorId": "2dc3755a-8e6c-4446-8618-cb355702d8d2",
+                  "text": "{\"record_type\":\"payroll\",\"employee_id\":\"CW-104\",\"period\":\"2026-09\",\"date\":\"2026-09-30\",\"overtime_hours\":\"15\"}"
+                }
+              ],
+              "datesInContext": [
+                "2026-09-30"
+              ],
+              "sourceMentions": [
+                "CW-104"
+              ],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 2,
+              "sourceRetrievedById": true
+            }
+          ],
+          "source": "on_device"
+        },
+        {
+          "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+          "digest": "db35ee9b47d954c6a208c63a85a2c44f7ab60636a7d3fecb86e3e4de67f16bb0",
+          "items": [
+            {
+              "anchorId": "6d825800-5871-462e-b72f-89783d0b8642",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "On 2026-10-10, the manager stated: I recall discussing overtime, but written approval is not in the supplied file.",
+              "subject": "",
+              "mentions": [
+                "manager",
+                "2026-10-10"
+              ],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "71b398ff-2810-4533-98eb-58cff035816b",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P2",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": [
+                  "manager",
+                  "2026-10-10"
+                ]
+              },
+              "reference": {
+                "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                "anchorId": "6d825800-5871-462e-b72f-89783d0b8642",
+                "quote": "On 2026-10-10, the manager stated: I recall discussing overtime, but written approval is not in the supplied file."
+              },
+              "sourceContext": [
+                {
+                  "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                  "anchorId": "1fc81636-3f15-4c8e-b0e1-bdff196df9b0",
+                  "text": "Synthetic manager response."
+                },
+                {
+                  "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                  "anchorId": "6d825800-5871-462e-b72f-89783d0b8642",
+                  "text": "On 2026-10-10, the manager stated: I recall discussing overtime, but written approval is not in the supplied file."
+                },
+                {
+                  "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                  "anchorId": "de932db0-7c8e-4e3c-8e31-089a41a42d0a",
+                  "text": "This may explain the approval discrepancy; request the approval record and the applicable rate schedule."
+                }
+              ],
+              "datesInContext": [
+                "2026-10-10"
+              ],
+              "sourceMentions": [
+                "manager",
+                "overtime",
+                "written approval"
+              ],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 2,
+              "sourceRetrievedById": true
+            },
+            {
+              "anchorId": "de932db0-7c8e-4e3c-8e31-089a41a42d0a",
+              "kind": "statement",
+              "domain": "HR",
+              "interpretation": "Source passage selected for review",
+              "quote": "This may explain the approval discrepancy; request the approval record and the applicable rate schedule.",
+              "subject": "",
+              "mentions": [
+                "approval record",
+                "rate schedule"
+              ],
+              "date": "",
+              "modality": "uncertain",
+              "condition": "",
+              "id": "d298da81-9a5f-4ffa-8321-f6620c0a3494",
+              "safetyVersion": "source-review-v4",
+              "modelProposal": {
+                "anchorId": "P3",
+                "kind": "statement",
+                "domain": "HR",
+                "mentions": [
+                  "approval record",
+                  "rate schedule"
+                ]
+              },
+              "reference": {
+                "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                "anchorId": "de932db0-7c8e-4e3c-8e31-089a41a42d0a",
+                "quote": "This may explain the approval discrepancy; request the approval record and the applicable rate schedule."
+              },
+              "sourceContext": [
+                {
+                  "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                  "anchorId": "6d825800-5871-462e-b72f-89783d0b8642",
+                  "text": "On 2026-10-10, the manager stated: I recall discussing overtime, but written approval is not in the supplied file."
+                },
+                {
+                  "documentId": "b7a094b5-ba05-488b-96f7-6a00c274483e",
+                  "anchorId": "de932db0-7c8e-4e3c-8e31-089a41a42d0a",
+                  "text": "This may explain the approval discrepancy; request the approval record and the applicable rate schedule."
+                }
+              ],
+              "datesInContext": [
+                "2026-10-10"
+              ],
+              "sourceMentions": [
+                "approval record",
+                "rate schedule"
+              ],
+              "sourceStatus": "source-linked",
+              "contextWarnings": [
+                "Source matching establishes quotation provenance only. Allegations, denials, conditions and applicability require investigator review."
+              ],
+              "selectionCount": 1,
+              "sourceRetrievedById": true
+            }
+          ],
+          "source": "on_device"
+        }
+      ],
+      "comparisons": [
+        {
+          "id": "4cb7d9ef-8841-40ab-a2ee-28ee42449193",
+          "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+          "rightId": "ec5c0e0f-c768-42a2-b18b-8aeb29f51d89",
+          "relationship": "requires_clarification",
+          "explanation": "Record identity, date range, units and completeness must be established before comparing values. Numerical alignment is not inferred by AI.",
+          "question": "Do these complete records concern the same person, period and units, and what does deterministic reconciliation establish?",
+          "review": "unresolved",
+          "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+          "safetyVersion": "source-review-v4",
+          "modelProposal": {
+            "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+            "rightId": "ec5c0e0f-c768-42a2-b18b-8aeb29f51d89",
+            "relationship": "requires_clarification",
+            "explanation": "",
+            "question": ""
+          }
+        },
+        {
+          "id": "28d8eda7-0641-4442-a5ce-ffcc5ec882e8",
+          "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+          "rightId": "5c51cbdf-ad64-49c8-bd89-ba3d6f225b47",
+          "relationship": "requires_clarification",
+          "explanation": "Record identity, date range, units and completeness must be established before comparing values. Numerical alignment is not inferred by AI.",
+          "question": "Do these complete records concern the same person, period and units, and what does deterministic reconciliation establish?",
+          "review": "unresolved",
+          "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+          "safetyVersion": "source-review-v4",
+          "modelProposal": {
+            "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+            "rightId": "5c51cbdf-ad64-49c8-bd89-ba3d6f225b47",
+            "relationship": "requires_clarification",
+            "explanation": "",
+            "question": ""
+          }
+        },
+        {
+          "id": "8f99cff6-2206-4947-b4f5-55e32e247841",
+          "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+          "rightId": "6c7296d9-bfbb-4ea5-99e6-d613acd0c570",
+          "relationship": "requires_clarification",
+          "explanation": "Record identity, date range, units and completeness must be established before comparing values. Numerical alignment is not inferred by AI.",
+          "question": "Do these complete records concern the same person, period and units, and what does deterministic reconciliation establish?",
+          "review": "unresolved",
+          "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+          "safetyVersion": "source-review-v4",
+          "modelProposal": {
+            "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+            "rightId": "6c7296d9-bfbb-4ea5-99e6-d613acd0c570",
+            "relationship": "requires_clarification",
+            "explanation": "",
+            "question": ""
+          }
+        },
+        {
+          "id": "a5be8dd8-fc53-4b0e-aaa8-da72bb18c452",
+          "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+          "rightId": "09f86c3c-9568-4671-baff-b045c78e48d0",
+          "relationship": "requires_clarification",
+          "explanation": "Record identity, date range, units and completeness must be established before comparing values. Numerical alignment is not inferred by AI.",
+          "question": "Do these complete records concern the same person, period and units, and what does deterministic reconciliation establish?",
+          "review": "unresolved",
+          "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+          "safetyVersion": "source-review-v4",
+          "modelProposal": {
+            "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+            "rightId": "09f86c3c-9568-4671-baff-b045c78e48d0",
+            "relationship": "requires_clarification",
+            "explanation": "",
+            "question": ""
+          }
+        },
+        {
+          "id": "ca623a9f-5d89-4273-bb71-76f8c3c2a28a",
+          "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+          "rightId": "19eb8514-980c-45a0-8053-df3d58b787ee",
+          "relationship": "requires_clarification",
+          "explanation": "Record identity, date range, units and completeness must be established before comparing values. Numerical alignment is not inferred by AI.",
+          "question": "Do these complete records concern the same person, period and units, and what does deterministic reconciliation establish?",
+          "review": "unresolved",
+          "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+          "safetyVersion": "source-review-v4",
+          "modelProposal": {
+            "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+            "rightId": "19eb8514-980c-45a0-8053-df3d58b787ee",
+            "relationship": "requires_clarification",
+            "explanation": "",
+            "question": ""
+          }
+        },
+        {
+          "id": "696ab750-46b0-43f5-926d-08122aa3fb6b",
+          "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+          "rightId": "2555b44c-f590-4c18-b6ad-ca2e16723d8d",
+          "relationship": "requires_clarification",
+          "explanation": "Record identity, date range, units and completeness must be established before comparing values. Numerical alignment is not inferred by AI.",
+          "question": "Do these complete records concern the same person, period and units, and what does deterministic reconciliation establish?",
+          "review": "unresolved",
+          "notes": "Automatic relationship withheld. Investigator review of the full sources is required.",
+          "safetyVersion": "source-review-v4",
+          "modelProposal": {
+            "leftId": "df855581-9fb0-4bf7-99a3-638344f32d3d",
+            "rightId": "2555b44c-f590-4c18-b6ad-ca2e16723d8d",
+            "relationship": "requires_clarification",
+            "explanation": "",
+            "question": ""
+          }
+        }
+      ],
+      "warnings": [
+        "The comparison context was limited to 12 interpretations. Additional passages require manual comparison or a focused follow-up investigation."
+      ]
+    }
+  ]
+}

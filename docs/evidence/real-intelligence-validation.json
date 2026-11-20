@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-11-19T00:04:37.026Z",
+  "synthetic": true,
+  "documents": 6,
+  "inferenceSources": [
+    "on_device"
+  ],
+  "items": 17,
+  "sourceLinked": 14,
+  "unverified": 3,
+  "comparisons": 5,
+  "status": "partial",
+  "warnings": [
+    "The comparison context was limited to 12 interpretations. Additional passages require manual comparison or a focused follow-up investigation."
+  ],
+  "allLinkedQuotesRevalidated": true,
+  "comparisonReferencesRevalidated": true,
+  "semanticAccuracyAccepted": false,
+  "qualityLimitations": [
+    "Single English synthetic case, not an accuracy benchmark.",
+    "Some party/type/domain interpretations are imprecise.",
+    "One proposed numeric alignment between a 10-hour timesheet row and 15-hour payroll total is misleading; deterministic reconciliation remains authoritative.",
+    "All proposed relationships remain unresolved for investigator review."
+  ]
+}

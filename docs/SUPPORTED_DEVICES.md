@@ -1,0 +1,7 @@
+# Supported devices
+
+**Verified November 19, 2026.** Firebase Web hybrid inference requires Chrome Desktop 139+ and a supported device model. Follow the official Web setup, including the current multimodal Nano flag. In Privacy center, check availability and use **Prepare on-device model** when the download is pending. A first download may take several minutes. [Firebase Web setup](https://firebase.google.com/docs/ai-logic/hybrid/web/get-started), [Chrome Prompt API requirements](https://developer.chrome.com/docs/ai/prompt-api)
+
+Regular Chrome on the development machine could run Nano. The dedicated disposable Chrome profile used for cloud testing could not, despite running on the same hardware. Browser profile readiness matters. The UI displays the actual SDK inference source after a response. [Device run](evidence/review-2026-11-19/live-nano.json), [disposable profile](evidence/review-2026-11-19/live-cloud.json)
+
+The narrow viewport test covers layout only. On unsupported devices, the local records, manual comparison, review and report remain usable. The production service worker supports offline reload after the initial successful load. A previous checkpoint recorded a separate successful Nano response under tab-level network emulation. That live offline model check and the earlier eight-sample Nano evaluation are historical runs. [Historical offline model evidence](evidence/offline-device-inference.json), [historical evaluation](QUALITY_VALIDATION.md)

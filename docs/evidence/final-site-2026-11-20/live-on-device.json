@@ -1,0 +1,17 @@
+{
+  "checkedOn": "2026-11-20",
+  "environment": "Configured localhost in regular Chrome 157",
+  "input": "Built-in six-document fictional case",
+  "documentSource": "on_device",
+  "documentsProcessed": 6,
+  "documentsTotal": 6,
+  "runStatus": "Complete",
+  "selectedPassagesChecked": 13,
+  "selectedPassagesTotal": 13,
+  "comparisonBatchesCompleted": 2,
+  "comparisonBatchesPlanned": 2,
+  "suggestedReviewQuestions": 12,
+  "rejectedDocumentResponses": 0,
+  "acceptedQuestionAndNoteVisibleInReport": true,
+  "acceptedQuestionAndNotePersistedAfterReload": true
+}

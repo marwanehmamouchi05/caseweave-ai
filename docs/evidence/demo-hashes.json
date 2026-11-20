@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-11-18T18:20:01.5717574Z",
+  "purpose": "Synthetic investigation integrity; not model training",
+  "files": [
+    {
+      "file": "employee-complaint.txt",
+      "sha256": "80d8d451ea1eb7ba2232323114783e130f489b834b1e3c07d6b80de4d45dfe93"
+    },
+    {
+      "file": "employment-agreement.txt",
+      "sha256": "08196acb443c120929e3ead5c6a236a85fed3dd8c82bd640a1b3744dcf88d7a3"
+    },
+    {
+      "file": "manager-response.txt",
+      "sha256": "2d01bcdf67918603fdfb3ab0486abcc20685123e2da3215d14eef7513870bfeb"
+    },
+    {
+      "file": "overtime-policy.txt",
+      "sha256": "80f421b0017e749a81c7dd10c47a048635c88db50266747749182176e4b9d533"
+    },
+    {
+      "file": "payroll.csv",
+      "sha256": "ba136ae18db05ea75e87527e887962451592cd02a22de3801c1ede06ea59a4b8"
+    },
+    {
+      "file": "timesheet.csv",
+      "sha256": "9a0c98e92b5da4525158b8ffbd41242d955d9e8850e6f122652ba4053359a988"
+    }
+  ],
+  "expectedFixture": "f3553306bcd44b1557da1f2343fb7e8c02d84af5581d87f60e33efad10e408a8"
+}

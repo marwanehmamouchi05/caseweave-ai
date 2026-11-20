@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-19",
+  "checks": {
+    "typescriptStrict": "passed",
+    "eslint": "passed",
+    "vitest": {
+      "passed": 47,
+      "failed": 0,
+      "files": 5,
+      "note": "SDK mocks and semantic-engine mocks are explicitly labelled, not real inference."
+    },
+    "chromeE2E": {
+      "passed": 8,
+      "failed": 0,
+      "skipped": 1,
+      "note": "The skipped test requires a production build and was executed separately."
+    },
+    "productionOfflineE2E": {
+      "passed": 1,
+      "failed": 0
+    },
+    "accessibility": {
+      "views": 8,
+      "themes": 2,
+      "automatedWcagTags": [
+        "wcag2a",
+        "wcag2aa"
+      ],
+      "violations": 0,
+      "note": "Automated checks are not a full manual accessibility audit or certification.",
+      "populatedIntelligenceFixture": "passed; explicitly labelled TEST_FIXTURE_NO_MODEL_EXECUTION"
+    },
+    "viteBuild": "passed; initial application JS about 532 KB minified; chunk size warning remains",
+    "privateDebugTokenAbsentFromProduction": "passed",
+    "buildScanPositiveAndNegativeControls": "passed",
+    "dependencyAudit": "zero vulnerabilities"
+  },
+  "liveFirebase": {
+    "hybridCloudFallback": "verified in_cloud",
+    "authorizedCloud": "verified in_cloud",
+    "isolatedProfileLocal": "failed safely: AI/api-not-enabled",
+    "everydayProfileLocal": "verified on_device after Chrome restart and completed download; see real-device-inference.json",
+    "protectedCanaryTransmitted": false,
+    "headedPersistentProfileLocal": "failed safely: unavailable / AI/api-not-enabled",
+    "hybridOnDevice": "verified on_device",
+    "offlineLocal": "verified on_device with app-tab CDP networking disabled; networking restored"
+  },
+  "trainingPerformed": false,
+  "checkedAt": "2026-11-19T08:55:50.573407+00:00",
+  "previousSemanticIntelligence": {
+    "implemented": true,
+    "realSyntheticExecutionVerified": true,
+    "documents": 6,
+    "sourceLinked": 14,
+    "unverified": 3,
+    "comparisons": 5,
+    "semanticAccuracyAccepted": false,
+    "uiFixtureOnly": false
+  },
+  "qualityUpgrade": {
+    "version": "source-review-v4",
+    "frozenGuardCases": 18,
+    "frozenGuardPassed": 18,
+    "realNanoCases": 8,
+    "realNanoPassed": 8,
+    "currentDemo": {
+      "documents": 6,
+      "sourceLinkedUnique": 13,
+      "reviewQuestions": 6,
+      "status": "partial",
+      "reason": "Comparison context limited to 12 selections"
+    },
+    "universalSemanticAccuracyClaimed": false,
+    "trainingPerformed": false
+  }
+}

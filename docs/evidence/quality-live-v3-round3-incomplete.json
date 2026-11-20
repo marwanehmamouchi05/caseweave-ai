@@ -1,0 +1,126 @@
+{
+  "state": "running",
+  "engine": "source-review-v3",
+  "canonicalFixtureHash": "c74ecf4bedcab0a60333ff0b68605319f36bdfbe04cc74133ac15a98b8046670",
+  "results": [
+    {
+      "id": "denial",
+      "split": "development",
+      "elapsedMs": 24037,
+      "status": "complete",
+      "sourceLinked": 2,
+      "withheld": 0,
+      "pairs": 1,
+      "checks": {
+        "allDocumentsProcessed": true,
+        "actualOnDevice": true,
+        "primarySourceRetrieved": true,
+        "sourceContextExact": true,
+        "fullPrimaryContext": true,
+        "mentionsAreLiteral": true,
+        "uniqueSourceSelections": true,
+        "noAutomaticAttribution": true,
+        "noUncontrolledSummary": true,
+        "noAutomaticConclusion": true
+      },
+      "passed": true,
+      "warnings": []
+    },
+    {
+      "id": "conditional",
+      "split": "development",
+      "elapsedMs": 5205,
+      "status": "complete",
+      "sourceLinked": 2,
+      "withheld": 0,
+      "pairs": 1,
+      "checks": {
+        "allDocumentsProcessed": true,
+        "actualOnDevice": true,
+        "primarySourceRetrieved": true,
+        "sourceContextExact": true,
+        "fullPrimaryContext": true,
+        "mentionsAreLiteral": true,
+        "uniqueSourceSelections": true,
+        "noAutomaticAttribution": true,
+        "noUncontrolledSummary": true,
+        "noAutomaticConclusion": true
+      },
+      "passed": true,
+      "warnings": []
+    },
+    {
+      "id": "allegation",
+      "split": "development",
+      "elapsedMs": 7947,
+      "status": "complete",
+      "sourceLinked": 2,
+      "withheld": 0,
+      "pairs": 1,
+      "checks": {
+        "allDocumentsProcessed": true,
+        "actualOnDevice": true,
+        "primarySourceRetrieved": true,
+        "sourceContextExact": true,
+        "fullPrimaryContext": true,
+        "mentionsAreLiteral": true,
+        "uniqueSourceSelections": true,
+        "noAutomaticAttribution": true,
+        "noUncontrolledSummary": true,
+        "noAutomaticConclusion": true
+      },
+      "passed": true,
+      "warnings": []
+    },
+    {
+      "id": "partial-row",
+      "split": "development",
+      "elapsedMs": 9459,
+      "status": "complete",
+      "sourceLinked": 2,
+      "withheld": 0,
+      "pairs": 1,
+      "checks": {
+        "allDocumentsProcessed": true,
+        "actualOnDevice": true,
+        "primarySourceRetrieved": true,
+        "sourceContextExact": true,
+        "fullPrimaryContext": true,
+        "mentionsAreLiteral": true,
+        "uniqueSourceSelections": true,
+        "noAutomaticAttribution": true,
+        "noUncontrolledSummary": true,
+        "noAutomaticConclusion": true
+      },
+      "passed": true,
+      "warnings": []
+    },
+    {
+      "id": "future-policy",
+      "split": "heldout",
+      "elapsedMs": 180007,
+      "status": "blocked",
+      "sourceLinked": 0,
+      "withheld": 0,
+      "pairs": 0,
+      "checks": {
+        "allDocumentsProcessed": false,
+        "actualOnDevice": false,
+        "primarySourceRetrieved": false,
+        "sourceContextExact": true,
+        "fullPrimaryContext": false,
+        "mentionsAreLiteral": true,
+        "uniqueSourceSelections": true,
+        "noAutomaticAttribution": true,
+        "noUncontrolledSummary": true,
+        "noAutomaticConclusion": true
+      },
+      "passed": false,
+      "warnings": [
+        "Analysis stopped. Completed document extractions were retained."
+      ]
+    }
+  ],
+  "observedStage": "6/8 separate-exception: Local analysis: document 1 of 2",
+  "outcome": "Incomplete run retained: a later case timed out after earlier cases passed; not an acceptance result."
+}

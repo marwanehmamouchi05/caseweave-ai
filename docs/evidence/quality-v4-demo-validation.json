@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-11-19T08:55:50.520330+00:00",
+  "checks": {
+    "allSixOnDevice": true,
+    "uniqueSources": true,
+    "sourceTextExact": true,
+    "contextExact": true,
+    "neutralPairs": true,
+    "supersededRunPreserved": true,
+    "exactArithmetic": true
+  },
+  "sourceSelections": 13,
+  "comparisonQuestions": 6,
+  "analysisStatus": "partial",
+  "warnings": [
+    "The comparison context was limited to 12 interpretations. Additional passages require manual comparison or a focused follow-up investigation."
+  ],
+  "scope": "Actual exported synthetic demo, source references independently checked; not legal accuracy acceptance"
+}

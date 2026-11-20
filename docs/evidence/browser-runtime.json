@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-11-19T08:53:52.552Z",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+  "languageModelAvailable": true,
+  "availability": "unavailable",
+  "externalRequests": [],
+  "requestCount": 30,
+  "note": "No Firebase configuration supplied. No live SDK inference succeeded."
+}

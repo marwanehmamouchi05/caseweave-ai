@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-11-18T21:55:10.198Z",
+  "reviewedSkill": "firebase:firebase-ai-logic-basics",
+  "platform": "Web",
+  "existingCloudProvisioning": "previous live Firebase cloud and hybrid fallback requests succeeded",
+  "profile": "everyday Chrome via application HTTP UI",
+  "availability": "downloading",
+  "retry": "Firebase ONLY_ON_DEVICE initialization retried using the updated adapter; no download progress or model response observed before manually stopping the waiting request",
+  "inferenceSource": null,
+  "localInferenceVerified": false,
+  "internalPageAccess": "remains blocked by browser security policy; no bypass attempted",
+  "codeChanged": false
+}

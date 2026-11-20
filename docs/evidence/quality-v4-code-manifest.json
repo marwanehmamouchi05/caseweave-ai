@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-11-19T08:41:02.459Z",
+  "files": [
+    {
+      "file": "src/intelligence.ts",
+      "sha256": "08ac7122a7a1fed63b30cc7855cce6995bbe8aa1a52634652e638caa7baf4a7a"
+    },
+    {
+      "file": "src/evidence-safety.ts",
+      "sha256": "49935b1eb14df0e1aa3dcaaf9a7bb95fe79c68c53c7ac9e43a78da39fd256ef8"
+    },
+    {
+      "file": "src/ai/firebase.ts",
+      "sha256": "7ccb6a5a4851ac975b1cde223adc866594f451e3c59561aa2926de6fa0812495"
+    },
+    {
+      "file": "src/ai/privacy.ts",
+      "sha256": "d9e79f181443c664f3da99bd2d788c3372abd82adf405a7a55bf266d1232d258"
+    },
+    {
+      "file": "src/domain.ts",
+      "sha256": "18dedec78033efbc887ab686acfd200ffe5dd0c106465c6de47b8693f9358148"
+    },
+    {
+      "file": "src/analysis.ts",
+      "sha256": "98f810d22936f6b7807473514f50fc9dabf96e58af63940455cafd6461f787a6"
+    },
+    {
+      "file": "src/quality-harness.ts",
+      "sha256": "9107c9fc8193102b87f1c66975d7c0a3a8fc0171f1a9492cef8b1504d3c133f6"
+    },
+    {
+      "file": "fixtures/quality/cases.v1.json",
+      "sha256": "da0d2ee54e45e977c86b78632084cf12134d17819635366b48f6c14007a2ed2b"
+    }
+  ],
+  "scope": "ID-only source selection; original text retrieved locally; unknown IDs rejected; bounded SDK wrappers and local retries"
+}

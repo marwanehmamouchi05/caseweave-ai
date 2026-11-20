@@ -1,0 +1,3 @@
+record_type,employee_id,period,date,overtime_hours,record_id
+payroll,EW-620,2026-10,2026-11-03,22.5,P-620
+payroll,EW-414,2026-10,2026-11-03,5,P-414

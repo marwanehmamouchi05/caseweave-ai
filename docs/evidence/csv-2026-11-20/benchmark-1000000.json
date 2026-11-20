@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-20T11:01:57.516Z",
+  "chrome": "157.0.8103.79",
+  "platform": "win32",
+  "cpu": "AMD Ryzen 9 7940HS w/ Radeon 780M Graphics     ",
+  "availableThreads": 16,
+  "ramGiB": 31,
+  "source": {
+    "synthetic": true,
+    "records": 1000000,
+    "bytes": 119000033,
+    "sha256": "52a1a6dda4b7e69932adfde3dcf1dbbb033fd8397594cbbf727b63ece357db61"
+  },
+  "profileMs": 2886,
+  "analysisMs": 5661,
+  "exportMs": 7225,
+  "numericTotal": "1250000",
+  "repeatedEntries": 900000,
+  "export": {
+    "bytes": 126888958,
+    "records": 1000000,
+    "firstAndLastSourceRowsVerified": true,
+    "sink": "Chrome origin-private file handle"
+  },
+  "canceledScanVerified": true,
+  "network": {
+    "externalRequests": 0,
+    "requestsWithBody": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-11-19T00:42:22.355Z",
+  "files": [
+    {
+      "file": "src/intelligence.ts",
+      "sha256": "6ebbf699d9903846bb85c666cec064668a647f29194296669633b3dd510ad622"
+    },
+    {
+      "file": "src/evidence-safety.ts",
+      "sha256": "f31b52af0940f2922b69814a7e00a074eaa6e0f1fcef1323655cdff6c6e68078"
+    },
+    {
+      "file": "src/ai/firebase.ts",
+      "sha256": "e0f7c2f6ed9ab18719c5d3ab4c3b4035dd42c13875d6c3e5b172ebcc2af75aab"
+    },
+    {
+      "file": "src/ai/privacy.ts",
+      "sha256": "d9e79f181443c664f3da99bd2d788c3372abd82adf405a7a55bf266d1232d258"
+    },
+    {
+      "file": "src/domain.ts",
+      "sha256": "d96c20c0ce1d2fa3ad1e079679d2ae2a87eb9f7da2f43e820361f95ecba89961"
+    },
+    {
+      "file": "src/analysis.ts",
+      "sha256": "3cc3b0f9defb13f9285faefe3eac33e397d78ecd2c7faa991e36f65e991030ae"
+    },
+    {
+      "file": "src/quality-harness.ts",
+      "sha256": "3c2b1a1f07b27a2e6498e4680fe3c3279c968206c73a75942affcd29bc4431bb"
+    },
+    {
+      "file": "fixtures/quality/cases.v1.json",
+      "sha256": "da0d2ee54e45e977c86b78632084cf12134d17819635366b48f6c14007a2ed2b"
+    }
+  ],
+  "scope": "Exact code before the final real Nano run; includes source-selection uniqueness check"
+}

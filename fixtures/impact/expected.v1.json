@@ -1,0 +1,26 @@
+[
+  {
+    "folder": "case-a",
+    "primary": "NY-104",
+    "duplicate": "NY-884",
+    "period": "2026-09",
+    "recorded": "28.25",
+    "paid": "24.5",
+    "difference": "3.75",
+    "approval": "unless the dated incident roster and Finance confirmation are both on file.",
+    "missing": "The final Finance confirmation was not supplied.",
+    "note": "Request the final dated incident roster and Finance confirmation."
+  },
+  {
+    "folder": "case-b",
+    "primary": "EW-620",
+    "duplicate": "EW-414",
+    "period": "2026-10",
+    "recorded": "28.25",
+    "paid": "22.5",
+    "difference": "5.75",
+    "approval": "except where a roster entry and HR's signed confirmation support an emergency call-in.",
+    "missing": "HR's signed confirmation was not supplied.",
+    "note": "Request the final roster and HR's signed confirmation for the claimed call-in."
+  }
+]

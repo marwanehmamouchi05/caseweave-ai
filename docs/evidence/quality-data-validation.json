@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-11-19T00:11:37.442Z",
+  "sha256": "da0d2ee54e45e977c86b78632084cf12134d17819635366b48f6c14007a2ed2b",
+  "cases": 18,
+  "development": 12,
+  "heldout": 6,
+  "checks": {
+    "allIdsUnique": true,
+    "nonemptySources": true,
+    "referenceLabelsMatchLiteralSources": true,
+    "hasPositiveAndNegativeReferences": true,
+    "noIdenticalSourcesAcrossSplits": true
+  },
+  "labelReview": "Expected outcomes manually reviewed against complete source context: denials remain denials; allegations are not facts; exceptions and dates remain present; amounts are not inferred; no automatic semantic relationship is accepted.",
+  "trainingPerformed": false
+}

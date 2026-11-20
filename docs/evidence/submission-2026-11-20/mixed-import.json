@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-11-20T12:35:44.573Z",
+  "input": "New synthetic mixed import",
+  "validDifferenceHours": 6,
+  "explicitZeroMatched": true,
+  "invalidUnitWithheld": true,
+  "partialImportReported": true,
+  "adjacentExceptionVisible": true,
+  "exportedExpectedReferences": true
+}

@@ -1,0 +1,15 @@
+{
+  "checkedOn": "2026-11-20",
+  "environment": "Configured localhost in prepared Chrome Desktop",
+  "input": "Built-in six-document fictional overtime case",
+  "deviceStatus": "Ready on this device",
+  "sdkSource": "on_device",
+  "selectedPassagesChecked": 13,
+  "selectedPassagesTotal": 13,
+  "completedComparisonBatches": 2,
+  "plannedComparisonBatches": 2,
+  "suggestedReviewQuestions": 12,
+  "acceptedQuestionAndNoteVisibleInReport": true,
+  "acceptedQuestionAndNotePersistedAfterReload": true,
+  "sourceLinksInSavedBrief": 2
+}

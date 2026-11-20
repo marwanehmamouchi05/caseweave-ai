@@ -1,0 +1,530 @@
+{
+  "pageErrors": 0,
+  "report": [
+    {
+      "label": "desktop",
+      "name": "Dashboard",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navigationOverflow": 0,
+      "viewButtons": 5,
+      "headerActions": [
+        "Page help",
+        "New case",
+        "Load demo case"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "desktop",
+      "name": "Documents",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navigationOverflow": 0,
+      "viewButtons": 16,
+      "headerActions": [
+        "Page help",
+        "Import evidence",
+        "Analyze evidence"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "desktop",
+      "name": "Data workbench",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navigationOverflow": 0,
+      "viewButtons": 6,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "desktop",
+      "name": "Investigation",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navigationOverflow": 0,
+      "viewButtons": 44,
+      "headerActions": [
+        "Page help",
+        "Import evidence",
+        "Analyze evidence"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "desktop",
+      "name": "Case intelligence",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navigationOverflow": 0,
+      "viewButtons": 15,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "desktop",
+      "name": "Evidence graph",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navigationOverflow": 0,
+      "viewButtons": 27,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "desktop",
+      "name": "Findings",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navigationOverflow": 0,
+      "viewButtons": 38,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "desktop",
+      "name": "Reports",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navigationOverflow": 0,
+      "viewButtons": 9,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "desktop",
+      "name": "Privacy center",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navigationOverflow": 0,
+      "viewButtons": 7,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": [
+          {
+            "antipattern": "straggler",
+            "severity": "advisory",
+            "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended."
+          },
+          {
+            "antipattern": "straggler",
+            "severity": "advisory",
+            "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended."
+          }
+        ]
+      }
+    },
+    {
+      "label": "desktop",
+      "name": "Settings",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navigationOverflow": 0,
+      "viewButtons": 6,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": [
+          {
+            "antipattern": "straggler",
+            "severity": "advisory",
+            "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended."
+          }
+        ]
+      }
+    },
+    {
+      "label": "phone",
+      "name": "Dashboard",
+      "width": 390,
+      "scrollWidth": 390,
+      "navigationOverflow": 0,
+      "viewButtons": 5,
+      "headerActions": [
+        "Page help",
+        "New case",
+        "Load demo case"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": [
+          {
+            "antipattern": "unbalanced-heading",
+            "severity": "advisory",
+            "description": "This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose."
+          },
+          {
+            "antipattern": "straggler",
+            "severity": "advisory",
+            "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended."
+          }
+        ]
+      }
+    },
+    {
+      "label": "phone",
+      "name": "Documents",
+      "width": 390,
+      "scrollWidth": 390,
+      "navigationOverflow": 0,
+      "viewButtons": 16,
+      "headerActions": [
+        "Page help",
+        "Import evidence",
+        "Analyze evidence"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": [
+          {
+            "antipattern": "straggler",
+            "severity": "advisory",
+            "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended."
+          }
+        ]
+      }
+    },
+    {
+      "label": "phone",
+      "name": "Data workbench",
+      "width": 390,
+      "scrollWidth": 390,
+      "navigationOverflow": 0,
+      "viewButtons": 6,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": [
+          {
+            "antipattern": "straggler",
+            "severity": "advisory",
+            "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended."
+          },
+          {
+            "antipattern": "straggler",
+            "severity": "advisory",
+            "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended."
+          }
+        ]
+      }
+    },
+    {
+      "label": "phone",
+      "name": "Investigation",
+      "width": 390,
+      "scrollWidth": 390,
+      "navigationOverflow": 0,
+      "viewButtons": 44,
+      "headerActions": [
+        "Page help",
+        "Import evidence",
+        "Analyze evidence"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": [
+          {
+            "antipattern": "straggler",
+            "severity": "advisory",
+            "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended."
+          }
+        ]
+      }
+    },
+    {
+      "label": "phone",
+      "name": "Case intelligence",
+      "width": 390,
+      "scrollWidth": 390,
+      "navigationOverflow": 0,
+      "viewButtons": 15,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "phone",
+      "name": "Evidence graph",
+      "width": 390,
+      "scrollWidth": 390,
+      "navigationOverflow": 0,
+      "viewButtons": 27,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "phone",
+      "name": "Findings",
+      "width": 390,
+      "scrollWidth": 390,
+      "navigationOverflow": 0,
+      "viewButtons": 38,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "phone",
+      "name": "Reports",
+      "width": 390,
+      "scrollWidth": 390,
+      "navigationOverflow": 0,
+      "viewButtons": 9,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "phone",
+      "name": "Privacy center",
+      "width": 390,
+      "scrollWidth": 390,
+      "navigationOverflow": 0,
+      "viewButtons": 7,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": [
+          {
+            "antipattern": "straggler",
+            "severity": "advisory",
+            "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended."
+          },
+          {
+            "antipattern": "straggler",
+            "severity": "advisory",
+            "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended."
+          },
+          {
+            "antipattern": "straggler",
+            "severity": "advisory",
+            "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended."
+          }
+        ]
+      }
+    },
+    {
+      "label": "phone",
+      "name": "Settings",
+      "width": 390,
+      "scrollWidth": 390,
+      "navigationOverflow": 0,
+      "viewButtons": 6,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": [],
+      "detector": {
+        "exit": 0,
+        "issues": []
+      }
+    },
+    {
+      "label": "small",
+      "name": "Dashboard",
+      "width": 320,
+      "scrollWidth": 320,
+      "navigationOverflow": 0,
+      "viewButtons": 5,
+      "headerActions": [
+        "Page help",
+        "New case",
+        "Load demo case"
+      ],
+      "axe": []
+    },
+    {
+      "label": "small",
+      "name": "Documents",
+      "width": 320,
+      "scrollWidth": 320,
+      "navigationOverflow": 0,
+      "viewButtons": 16,
+      "headerActions": [
+        "Page help",
+        "Import evidence",
+        "Analyze evidence"
+      ],
+      "axe": []
+    },
+    {
+      "label": "small",
+      "name": "Data workbench",
+      "width": 320,
+      "scrollWidth": 320,
+      "navigationOverflow": 0,
+      "viewButtons": 6,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": []
+    },
+    {
+      "label": "small",
+      "name": "Investigation",
+      "width": 320,
+      "scrollWidth": 320,
+      "navigationOverflow": 0,
+      "viewButtons": 44,
+      "headerActions": [
+        "Page help",
+        "Import evidence",
+        "Analyze evidence"
+      ],
+      "axe": []
+    },
+    {
+      "label": "small",
+      "name": "Case intelligence",
+      "width": 320,
+      "scrollWidth": 320,
+      "navigationOverflow": 0,
+      "viewButtons": 15,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": []
+    },
+    {
+      "label": "small",
+      "name": "Evidence graph",
+      "width": 320,
+      "scrollWidth": 320,
+      "navigationOverflow": 0,
+      "viewButtons": 27,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": []
+    },
+    {
+      "label": "small",
+      "name": "Findings",
+      "width": 320,
+      "scrollWidth": 320,
+      "navigationOverflow": 0,
+      "viewButtons": 38,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": []
+    },
+    {
+      "label": "small",
+      "name": "Reports",
+      "width": 320,
+      "scrollWidth": 320,
+      "navigationOverflow": 0,
+      "viewButtons": 9,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": []
+    },
+    {
+      "label": "small",
+      "name": "Privacy center",
+      "width": 320,
+      "scrollWidth": 320,
+      "navigationOverflow": 0,
+      "viewButtons": 7,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": []
+    },
+    {
+      "label": "small",
+      "name": "Settings",
+      "width": 320,
+      "scrollWidth": 320,
+      "navigationOverflow": 0,
+      "viewButtons": 6,
+      "headerActions": [
+        "Page help"
+      ],
+      "axe": []
+    }
+  ]
+}

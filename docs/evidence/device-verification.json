@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-11-18T21:31:30.677Z",
+  "profile": "dedicated persistent headed Chrome",
+  "removedTestArguments": [
+    "--disable-background-networking",
+    "--disable-component-update"
+  ],
+  "samples": [
+    {
+      "elapsedSeconds": 143,
+      "status": "Device model\nunavailable\nLast SDK inference source\nNo inference executed\nCloud authorization\nNo standing authorization · single request only\nDownload\nNot started"
+    },
+    {
+      "elapsedSeconds": 163,
+      "status": "Device model\nunavailable\nLast SDK inference source\nNo inference executed\nCloud authorization\nNo standing authorization · single request only\nDownload\nNot started"
+    }
+  ],
+  "local": {
+    "source": null,
+    "output": [],
+    "error": [
+      "AI: Local LanguageModel API not available in this environment. (AI/api-not-enabled)"
+    ]
+  },
+  "hybrid": null,
+  "error": "TimeoutError",
+  "enabledTestFeatures": [
+    "OptimizationGuideOnDeviceModel",
+    "AIPromptAPIMultimodalInput"
+  ],
+  "note": "Dedicated headed Chrome profile; this does not diagnose the everyday profile download. No real on_device response."
+}

@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-11-19T09:39:49.490Z",
+  "profile": "Regular Chrome using the local configured Vite app",
+  "source": "on_device",
+  "genericHybridSource": "on_device",
+  "observedCloudGenerationPostsDuringHybridAndRejection": 0,
+  "documentCount": 6,
+  "linkedSelections": 14,
+  "comparisonCount": 6,
+  "crossDocumentPairs": 5,
+  "status": "partial",
+  "warnings": [
+    "The comparison context was limited to 12 interpretations. Additional passages require manual comparison or a focused follow-up investigation."
+  ],
+  "rejectedResponses": 0,
+  "observedPersistedInReportAfterReload": true,
+  "caseBackupSha256": "12afd2e16d340f1200d9c97c81a052adb8e7d9c87c2fdd6335cbbbd445e63fe3",
+  "demoSourceHashes": [
+    {
+      "file": "employee-complaint.txt",
+      "sha256": "80d8d451ea1eb7ba2232323114783e130f489b834b1e3c07d6b80de4d45dfe93"
+    },
+    {
+      "file": "employment-agreement.txt",
+      "sha256": "08196acb443c120929e3ead5c6a236a85fed3dd8c82bd640a1b3744dcf88d7a3"
+    },
+    {
+      "file": "overtime-policy.txt",
+      "sha256": "80f421b0017e749a81c7dd10c47a048635c88db50266747749182176e4b9d533"
+    },
+    {
+      "file": "timesheet.csv",
+      "sha256": "9a0c98e92b5da4525158b8ffbd41242d955d9e8850e6f122652ba4053359a988"
+    },
+    {
+      "file": "payroll.csv",
+      "sha256": "ba136ae18db05ea75e87527e887962451592cd02a22de3801c1ede06ea59a4b8"
+    },
+    {
+      "file": "manager-response.txt",
+      "sha256": "2d01bcdf67918603fdfb3ab0486abcc20685123e2da3215d14eef7513870bfeb"
+    }
+  ],
+  "codeSha256": {
+    "src/intelligence.ts": "6b9daaf1c965c7ba02c74afb0d51c21227f93d96333bda87a132233624e3b03f",
+    "src/evidence-safety.ts": "76b07e77f195cd3133146d89b42b77e867ab51ea5b90c8ff5766a5c943fed6b6",
+    "src/analysis.ts": "5d5f41d5d3d6cbc8634e583d9ee7fb82dd9f7a1e1bcda3d57e7d9ee5c56a0b17",
+    "src/ai/firebase.ts": "f5ea089c439b9763428ffc0cba261c52f3d6e259adc9298d45094ed69b5d378b",
+    "src/ai/privacy.ts": "829e86b5b0456690b1f787828d921c935543ad60c92ab81a3646c965896972e8",
+    "src/domain.ts": "b160f661ff8022cb262a1d49e460f03724e13358e3237f1f3eb0a90c82212aa4",
+    "src/App.tsx": "9db7d8482191270cf3b4e691c811d0138829377ca9d107708e17a19513727311"
+  },
+  "scope": "Compared exported source anchors and adjacent text against the six fictional inputs, checked pair references and the saved human review. This is one real workflow run, not a statistical benchmark."
+}

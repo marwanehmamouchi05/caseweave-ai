@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-11-19T00:34:11.365Z",
+  "files": [
+    {
+      "file": "src/intelligence.ts",
+      "sha256": "0540e951dc766e622425a397931ee7e5706ea61d318480691665526f3c31c084"
+    },
+    {
+      "file": "src/evidence-safety.ts",
+      "sha256": "89e1a7228a3af301afb40daf5d698bebfaa3be3b1440f17a5133e52da094b5cd"
+    },
+    {
+      "file": "src/ai/firebase.ts",
+      "sha256": "40026c98e02a4e7582707199ba4811d5eed99f55dcf7ff6acdf5b3e0878eb4ef"
+    },
+    {
+      "file": "src/ai/privacy.ts",
+      "sha256": "d9e79f181443c664f3da99bd2d788c3372abd82adf405a7a55bf266d1232d258"
+    },
+    {
+      "file": "src/domain.ts",
+      "sha256": "d96c20c0ce1d2fa3ad1e079679d2ae2a87eb9f7da2f43e820361f95ecba89961"
+    },
+    {
+      "file": "src/analysis.ts",
+      "sha256": "3cc3b0f9defb13f9285faefe3eac33e397d78ecd2c7faa991e36f65e991030ae"
+    },
+    {
+      "file": "src/quality-harness.ts",
+      "sha256": "ac6cf49435fd4132b30ea2a51a53e1e9f298b80730b0a361983523a2b8bfc4e6"
+    },
+    {
+      "file": "fixtures/quality/cases.v1.json",
+      "sha256": "da0d2ee54e45e977c86b78632084cf12134d17819635366b48f6c14007a2ed2b"
+    }
+  ],
+  "scope": "Exact implementation and frozen fixture bytes before second real Nano run"
+}

@@ -1,0 +1,439 @@
+{
+  "checkedAt": "2026-11-19T08:56:26.111761+00:00",
+  "privateTokenInPreparedSource": false,
+  "trainingPerformed": false,
+  "files": [
+    {
+      "file": ".env.example",
+      "sha256": "17d5766e963ec230a76a26928edf408908d34ae280457f3d4ce8dbac5d62a888"
+    },
+    {
+      "file": ".firebaserc",
+      "sha256": "33e985f2db53eb164e15d5247495406de102b4c78158c3e8d904da02b0c7dc49"
+    },
+    {
+      "file": ".gitignore",
+      "sha256": "64a079f8158ae78732620c178b11ab22c8ae40550df4db2e92d8847a11c543f2"
+    },
+    {
+      "file": "AGENTS.md",
+      "sha256": "7f2246faf2320b5daa68939d40a34679e643019258e98b58ac3275f46db677bb"
+    },
+    {
+      "file": "docs/ARCHITECTURE.md",
+      "sha256": "080924a3573ee4e69b02c809d1598b52e9bf26421c425e681efa0802752951ea"
+    },
+    {
+      "file": "docs/CREDITS.md",
+      "sha256": "f4145aa5dd7b0dd8c71080c70c548ccaf2806eb5637890d4b006788110c5a75e"
+    },
+    {
+      "file": "docs/DEVPOST_DRAFT.md",
+      "sha256": "518928f5fd76de017f71ecbfbee5abfb985aa466bb7ddbeefc71aa5c8302aac6"
+    },
+    {
+      "file": "docs/evidence/browser-runtime.json",
+      "sha256": "044654369859b578a48565611554f136a0dfb25e166a88986504c257e2011817"
+    },
+    {
+      "file": "docs/evidence/dashboard.png",
+      "sha256": "5ad549259b01514e56de0b8b8cccdeb8f37c9f253d59cf42458b32c7f03dfdd7"
+    },
+    {
+      "file": "docs/evidence/demo-hashes.json",
+      "sha256": "274a29068950144ded0a852570d748e6d816816b930aa37a556bb0b41791cb88"
+    },
+    {
+      "file": "docs/evidence/dependency-audit.json",
+      "sha256": "8c6267bd2c20173acf394b5617e484888d9c825bc528499aaafe77a1d7219c1f"
+    },
+    {
+      "file": "docs/evidence/device-verification.json",
+      "sha256": "5eb3c38739a398140f46362a888e53984bcb6627ee2d0c6de425cdf060a63764"
+    },
+    {
+      "file": "docs/evidence/device-verification.png",
+      "sha256": "87e253962594ef854a186142674abbcb295cdd83f2c2b66f29e4fd085cb6d34d"
+    },
+    {
+      "file": "docs/evidence/everyday-profile-local.json",
+      "sha256": "24dc9c7716b474dfe12edf4b9a24e62230598bd2d7c3e391b1ffbf5801c5875f"
+    },
+    {
+      "file": "docs/evidence/firebase-plugin-followup.json",
+      "sha256": "1876917c975b574aa60fea31c0ceafcc096ef389dca2a65ee815b78fb3007753"
+    },
+    {
+      "file": "docs/evidence/intelligence-ui-fixture-mobile.png",
+      "sha256": "55cc4756a8367cb6fee266c38c2424b954f0b660dd69f1b586fe9f2a08649186"
+    },
+    {
+      "file": "docs/evidence/intelligence-ui-fixture.png",
+      "sha256": "7f0b794bdc0859cea8864d9aa4bfe51cbe161ec936ebdf8d9b99b857a645d8d4"
+    },
+    {
+      "file": "docs/evidence/investigation.png",
+      "sha256": "b6cafc99ee00c2ea4730546743d1b30d5dcdfda899a586485365ae42fd95e2c9"
+    },
+    {
+      "file": "docs/evidence/live-inference.json",
+      "sha256": "8b90450fe957f91badf1f5632cfb6718479fcc0550548c3f96217d0727eb841a"
+    },
+    {
+      "file": "docs/evidence/local-initialization-timeout.jpg",
+      "sha256": "c305b40f5adccbd1a6b6e951978fa094cd374f51b48cd212d22abea40e468fed"
+    },
+    {
+      "file": "docs/evidence/offline-device-inference.json",
+      "sha256": "4db237cf2ea9e3aba03b8d64aee29df38bdaaf0b1b2c355d5e50fe25f8a6be04"
+    },
+    {
+      "file": "docs/evidence/offline-device-result.jpg",
+      "sha256": "7ae49c5931b532c349a7cc1e067d9f4b4d40e76889600249ba12bc344f2491d4"
+    },
+    {
+      "file": "docs/evidence/on-device-real.jpg",
+      "sha256": "2ffe16661ae07c53f4f97a5f7224383b5aad07a743f38e24953b0bd54788cb9a"
+    },
+    {
+      "file": "docs/evidence/privacy-live.png",
+      "sha256": "210a2af01cd3d177f5a667b14c43ea6c81a01be1d13e97b5fd89ece6a1c5a727"
+    },
+    {
+      "file": "docs/evidence/quality-all.json",
+      "sha256": "824c21f791b795daf6a73bb57f37d40ca7b9dfe6e43c85b275919ccd23b10538"
+    },
+    {
+      "file": "docs/evidence/quality-baseline.json",
+      "sha256": "e080a22cc40ec7736943b1c8861287047aa119e61ac66b5a6d11d06574b4a0e9"
+    },
+    {
+      "file": "docs/evidence/quality-data-validation.json",
+      "sha256": "5282551679a5609e094d2a6d8b2a2105a028dcf2a5fe8050dfef3a92b39d4c54"
+    },
+    {
+      "file": "docs/evidence/quality-development.json",
+      "sha256": "9f0de06c4f104ef690bbde672c008a77c7bdce3e2b87f76ec4eb7122d274940f"
+    },
+    {
+      "file": "docs/evidence/quality-heldout.json",
+      "sha256": "583649fc5716be4578d395ba4fedbda06d8cfa472f735d2ef9eca9a232f1c3a9"
+    },
+    {
+      "file": "docs/evidence/quality-live-v3-round2.json",
+      "sha256": "29d61696d41fc4306eedf3aefbd55001f502479bf40bd56a268b8ebd08a84a0d"
+    },
+    {
+      "file": "docs/evidence/quality-live-v3-round3-incomplete.json",
+      "sha256": "bcc7170cca9806f4d36b34db404b41efe89304e9c7b1c041f29e859b9fa3c33b"
+    },
+    {
+      "file": "docs/evidence/quality-live-v3-round4.json",
+      "sha256": "110b69bfa723abc4303baba909df4a23ba58974258a04ac058747bb09208f51f"
+    },
+    {
+      "file": "docs/evidence/quality-live-v3-round5.json",
+      "sha256": "73f68d8da64c0d854b9bd5684e2de3c5c4ab67d883b05b2ce2a2caad9870081c"
+    },
+    {
+      "file": "docs/evidence/quality-live-v3.jpg",
+      "sha256": "d2f203456a53eec0e9679706d8b6a3c81da3dc64737f5336e64fdd7a5ea5e741"
+    },
+    {
+      "file": "docs/evidence/quality-live-v3.json",
+      "sha256": "14c42b8656d8fbcf2c56f9e2331b689d2cba90771bf0b9608262209dee95bc21"
+    },
+    {
+      "file": "docs/evidence/quality-live-v4.json",
+      "sha256": "2b4ca8747e97eaf96ff61b2c3544053a4a9fa112b384437632761055caa44b9e"
+    },
+    {
+      "file": "docs/evidence/quality-release-code-manifest.json",
+      "sha256": "b677db67b0029af5a22f3b2fbe6d2719dc358bb4b16c0bb50000ae3863166485"
+    },
+    {
+      "file": "docs/evidence/quality-run2-code-manifest.json",
+      "sha256": "31785d1de84f07b4cc9ecaddb4e792e90bc0559fc77756ba6be300315202dd18"
+    },
+    {
+      "file": "docs/evidence/quality-run3-code-manifest.json",
+      "sha256": "a379e0c483cfa1d7d6a6eba8842b228494835d11dbfbc5d897b269e1aac1fd48"
+    },
+    {
+      "file": "docs/evidence/quality-run4-code-manifest.json",
+      "sha256": "231e8d4bbfbf347f4a079eaff50d60f35d76cf0751ef0f60f522f59820718a74"
+    },
+    {
+      "file": "docs/evidence/quality-run5-code-manifest.json",
+      "sha256": "f507a10ff3ca585ff4b322439f4c3c4bcd0db65286604b1dd08910a7b66bb647"
+    },
+    {
+      "file": "docs/evidence/quality-v4-app.jpg",
+      "sha256": "65efbf51a0aacbb52ffd4f302a544a0390e2917adabee04e183bfeb2c87d0d5b"
+    },
+    {
+      "file": "docs/evidence/quality-v4-code-manifest.json",
+      "sha256": "26e3b8642ba969be394b4f1d14fa6728d5c55e700fe5274b91f63ee78e221692"
+    },
+    {
+      "file": "docs/evidence/quality-v4-demo-case.json",
+      "sha256": "cb19c2e2dab9523174059dfcf198134e6b5ad1459e3d09c9807597e6433d1a4f"
+    },
+    {
+      "file": "docs/evidence/quality-v4-demo-validation.json",
+      "sha256": "d2f8bb61c8814b99dfc27d41e8c1e4d1dcabed1bee32f18779fd643237579994"
+    },
+    {
+      "file": "docs/evidence/ready-investigation.jpg",
+      "sha256": "491bec86c874299bfa100b9b1b20988d53832f48f3ed54f2a67709d02e924da8"
+    },
+    {
+      "file": "docs/evidence/real-device-inference.json",
+      "sha256": "8e2cb295f101f7c36bef26a922c54bc40e0757aedc80637245d92c3474917eb6"
+    },
+    {
+      "file": "docs/evidence/real-intelligence-case.json",
+      "sha256": "1261a82e1d4f0bef121a030abcc2e746d4e0e6760d1cb678fffa1f07b637a8be"
+    },
+    {
+      "file": "docs/evidence/real-intelligence-source.jpg",
+      "sha256": "a9f1620450f0a2bd3db20a5424227ea779660fe3f63461814652a471192daa06"
+    },
+    {
+      "file": "docs/evidence/real-intelligence-validation.json",
+      "sha256": "2b3569bdf05c2f43b70eefaff097e74097f8028abdbd49ad05137afc294496f2"
+    },
+    {
+      "file": "docs/evidence/validation-summary.json",
+      "sha256": "ffe0710babad1bf3b0958d3e0a9d73874540c556f16b663176cdfd05fbbee232"
+    },
+    {
+      "file": "docs/FINAL_REPORT.md",
+      "sha256": "072f3d79663e308cecc3dd53ff62515f0dbb4c1a4fa8030f52f4d84423cbe9f0"
+    },
+    {
+      "file": "docs/HACKATHON_COMPLIANCE.md",
+      "sha256": "cd2c2275c549bc3ce2fcaa49b97e31d83ef40d78ed61790ae7f1bbb743100fcf"
+    },
+    {
+      "file": "docs/PRIVACY.md",
+      "sha256": "f64c2718c044ab3e979a149c76e2ad764c6d60c6d30c7802382d6bc352ea9ea9"
+    },
+    {
+      "file": "docs/PROGRESS.md",
+      "sha256": "557cb2816e5f5c5a911c453129b6a2078240debd77fb4c02943d765ded88e0ff"
+    },
+    {
+      "file": "docs/QUALITY_VALIDATION.md",
+      "sha256": "a72076e16a9210f03af9e82fe99bc1a78f124dfa2b97bdfb2ac12e9fb2a47b80"
+    },
+    {
+      "file": "docs/SUPPORTED_DEVICES.md",
+      "sha256": "c20b9763a1ba639b50b67d9e1ada01ed22f9f206852dd2f5d97b8de88909f0de"
+    },
+    {
+      "file": "docs/UPGRADE_RESEARCH.md",
+      "sha256": "69fd2eb7a804879bfa7ac866c0d7cbb046e9dd9baf85e83af581649c20d2789f"
+    },
+    {
+      "file": "docs/VIDEO_SCRIPT.md",
+      "sha256": "cfd6327c90fd482b73475e1d180be8e2bdd3c823ca7d54aeb3b9a928c9e160a1"
+    },
+    {
+      "file": "docs/WORK_SUMMARY.md",
+      "sha256": "a8d8811c9ccf65f38a8659839e7cd0eb6ac1b7e4a5531149e718a5fa9a39b11b"
+    },
+    {
+      "file": "e2e/accessibility.spec.ts",
+      "sha256": "2223832ba6f76f43805f9a1f2970fb2d7fff6d530b66d1655b08c1ad31c7d807"
+    },
+    {
+      "file": "e2e/intelligence.spec.ts",
+      "sha256": "c333e0fbf95c75c49c88a66947b11555530365e69e2382906f00ca2227169bbb"
+    },
+    {
+      "file": "e2e/investigation.spec.ts",
+      "sha256": "c0c61e36316c647d23d20f5b43ae0a9b510f260f66d3e0e5e3c6032c0f555a40"
+    },
+    {
+      "file": "e2e/offline.spec.ts",
+      "sha256": "33aa8d799c4d2d08eb463890d0e09ef414d67a82e2f1340c6bffdfc16a0966ab"
+    },
+    {
+      "file": "eslint.config.js",
+      "sha256": "ef2a4515a02302d43cc69c89737e4cd9ed54ba07521a82af39599e8c99e2bbb3"
+    },
+    {
+      "file": "firebase.json",
+      "sha256": "35a1437b3e6c0e252b83cd05f3f4671d081d2a1a203cb059d680a2349a0c8103"
+    },
+    {
+      "file": "fixtures/expected-demo.json",
+      "sha256": "f3553306bcd44b1557da1f2343fb7e8c02d84af5581d87f60e33efad10e408a8"
+    },
+    {
+      "file": "fixtures/quality/cases.v1.json",
+      "sha256": "da0d2ee54e45e977c86b78632084cf12134d17819635366b48f6c14007a2ed2b"
+    },
+    {
+      "file": "index.html",
+      "sha256": "13d93623bd0b92ccc2fced583ae56b1675ebdbadb8ddd3bfd44e95cce98916a9"
+    },
+    {
+      "file": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "cbbd4f823735083f0f7901990a18206480d65386e8f6a4c770cce6eb725c6a27"
+    },
+    {
+      "file": "package.json",
+      "sha256": "10c56b187a94d7ef449cbd32cd37c84b7a2230af10fc6e2a49fc904d5ab80527"
+    },
+    {
+      "file": "playwright.config.ts",
+      "sha256": "288e47ace80abe83d31aabefada48f9cd18ced41d07689afb13e1d1ad89c25ae"
+    },
+    {
+      "file": "public/demo/employee-complaint.txt",
+      "sha256": "80d8d451ea1eb7ba2232323114783e130f489b834b1e3c07d6b80de4d45dfe93"
+    },
+    {
+      "file": "public/demo/employment-agreement.txt",
+      "sha256": "08196acb443c120929e3ead5c6a236a85fed3dd8c82bd640a1b3744dcf88d7a3"
+    },
+    {
+      "file": "public/demo/manager-response.txt",
+      "sha256": "2d01bcdf67918603fdfb3ab0486abcc20685123e2da3215d14eef7513870bfeb"
+    },
+    {
+      "file": "public/demo/overtime-policy.txt",
+      "sha256": "80f421b0017e749a81c7dd10c47a048635c88db50266747749182176e4b9d533"
+    },
+    {
+      "file": "public/demo/payroll.csv",
+      "sha256": "ba136ae18db05ea75e87527e887962451592cd02a22de3801c1ede06ea59a4b8"
+    },
+    {
+      "file": "public/demo/timesheet.csv",
+      "sha256": "9a0c98e92b5da4525158b8ffbd41242d955d9e8850e6f122652ba4053359a988"
+    },
+    {
+      "file": "quality.html",
+      "sha256": "b3c7fdb9564203c095fe404b9e7258592bfa69b581550dd132c0caf2c593806d"
+    },
+    {
+      "file": "README.md",
+      "sha256": "d409606b94bf408ac9b6870b8be2c0758f43586aef538019c5390d8d7a40c69e"
+    },
+    {
+      "file": "scripts/check-build.mjs",
+      "sha256": "2d85b42144173756acb339534612a0e0780a18a7d6b6be37a3f3075446b78c29"
+    },
+    {
+      "file": "scripts/export-demo.mjs",
+      "sha256": "735572e4b3c2275b17abd3e1f7266a376ee7e46c309679408d94980b1820731c"
+    },
+    {
+      "file": "scripts/test-build-scan.mjs",
+      "sha256": "d61768060d7aa1a89a176dfaebb17486c198338030bb028f7f420011d2e0367a"
+    },
+    {
+      "file": "scripts/verify-device.mjs",
+      "sha256": "ed9abeb14db82b61c5e7a459a243838bb154cc0a839a9385bf10466dbee41f0a"
+    },
+    {
+      "file": "scripts/verify-live.mjs",
+      "sha256": "ef3f2ebd6a24bd4f650ea667a382f3e40b2bc3e6d591f86cccad15c2e60816bb"
+    },
+    {
+      "file": "src/ai/firebase.test.ts",
+      "sha256": "babd4e1e4af3bb1a9cf113b466f175630907049ad93c6598b3c68270852c56bc"
+    },
+    {
+      "file": "src/ai/firebase.ts",
+      "sha256": "7ccb6a5a4851ac975b1cde223adc866594f451e3c59561aa2926de6fa0812495"
+    },
+    {
+      "file": "src/ai/privacy.ts",
+      "sha256": "d9e79f181443c664f3da99bd2d788c3372abd82adf405a7a55bf266d1232d258"
+    },
+    {
+      "file": "src/analysis.ts",
+      "sha256": "98f810d22936f6b7807473514f50fc9dabf96e58af63940455cafd6461f787a6"
+    },
+    {
+      "file": "src/App.tsx",
+      "sha256": "83ac638ed0e2f55b38e255f2f0f4b3222289231bb1f19f2302d7c51f863db18f"
+    },
+    {
+      "file": "src/components/IntelligencePanel.tsx",
+      "sha256": "6a36efd5b2c704f3006ac687e5d8d9f3b78291c530bda0b5d22b72896b3f407f"
+    },
+    {
+      "file": "src/core.test.ts",
+      "sha256": "756001d24bd2c2960c41166a3a7b1135cc6bb6dc3ba89ecf642204523c895a2e"
+    },
+    {
+      "file": "src/demo.ts",
+      "sha256": "bafed5677e0c921cd90215598a58266344053bb6d833c81344d98c7950f709d2"
+    },
+    {
+      "file": "src/domain.ts",
+      "sha256": "d8386cbda9fc4e93ba1a63e3a4bf61a3dd0b4fe8817a5e17963df26ef70abdcc"
+    },
+    {
+      "file": "src/evidence-safety.ts",
+      "sha256": "fa65083237144a7d292acca0cbb649ef43480ca895dc52520c0bdb9cb649c19f"
+    },
+    {
+      "file": "src/intelligence.test.ts",
+      "sha256": "dda17e19e3e414d2bdceba305c1dde5f0716fe6c25cfe06af6c039962e717c32"
+    },
+    {
+      "file": "src/intelligence.ts",
+      "sha256": "6fd8daef7b5760f626e73e6e1e57c9ef994c1fef8e249f4fa29c69bd724b5658"
+    },
+    {
+      "file": "src/main.tsx",
+      "sha256": "5e550e48fa584dda6e88936f24b86a03412ad8956e6cc82d01bf071acfe129df"
+    },
+    {
+      "file": "src/parsing.ts",
+      "sha256": "20781a1ced5fad6c8c44e20b0e212640844c65ed958c44d270ea7fa866d2a8d3"
+    },
+    {
+      "file": "src/quality-harness.ts",
+      "sha256": "9107c9fc8193102b87f1c66975d7c0a3a8fc0171f1a9492cef8b1504d3c133f6"
+    },
+    {
+      "file": "src/quality.test.ts",
+      "sha256": "7888407103eeba0ae4980d6d79f21322b4452918f7e5c4067aec22d8ed016234"
+    },
+    {
+      "file": "src/reporting.ts",
+      "sha256": "ced617d79f081f889edcd21722c60cd864b798a5c934b45a681839665a49597b"
+    },
+    {
+      "file": "src/storage.test.ts",
+      "sha256": "4a7de381ae09ccef2ce39504799b264fed78353b09ffdbe4f247d1f1c08a2034"
+    },
+    {
+      "file": "src/storage.ts",
+      "sha256": "83e62f7d0be3ed5e944d8218e9d25cc6130156daee7759dab8287b6cb4789ab9"
+    },
+    {
+      "file": "src/styles.css",
+      "sha256": "edf97649525cdfde36a3f92635f77a846bb3b99c7fad6e8ec77f0d8cc1834cfa"
+    },
+    {
+      "file": "tsconfig.json",
+      "sha256": "88f4db5943fec781e660b0693b3c4e799ef3eb037162616bd6797b6d199dbe2c"
+    },
+    {
+      "file": "vite.config.ts",
+      "sha256": "59175e0bed1d9fa4d0d70f57d30a2324742c2a5292ec68be7df8fef7a6fa31e8"
+    }
+  ]
+}

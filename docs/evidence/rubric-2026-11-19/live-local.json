@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-11-19T10:22:12.116Z",
+  "profile": "Regular Chrome, configured localhost",
+  "documentExtractions": 6,
+  "documentSdkSource": "on_device",
+  "comparisonBatchesSource": "on_device",
+  "considered": 13,
+  "selected": 13,
+  "comparisonBatches": 2,
+  "reviewQuestions": 12,
+  "crossDocumentPairs": 10,
+  "intake": "complete",
+  "notesPersistedAfterReload": true,
+  "caseSha256": "71030e7c21a111353940521f1add251863df0536c6754c8159d79e9ac1d1c843",
+  "fixtureHash": "f3553306bcd44b1557da1f2343fb7e8c02d84af5581d87f60e33efad10e408a8",
+  "engineSha256": "94926391bbc3bab31d4142846668731b77295f23245a0f48104650f89f12725d",
+  "publicHybridSource": "on_device"
+}

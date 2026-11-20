@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-11-19T10:19:35.926Z",
+  "scope": "Automated Chrome workflow checks. Fictional sources. Counts measure exercised workflows.",
+  "command": "npm run test:e2e",
+  "fictionalCasesPassed": 2,
+  "checks": [
+    "Supported totals and source lines",
+    "Repeated payroll ID withheld",
+    "Conditional policy text and missing confirmation visible",
+    "Reviewed follow-up export with source locations"
+  ],
+  "humanReviewers": 0,
+  "timeSavingsMeasured": false,
+  "assets": {
+    "fixtures/impact/expected.v1.json": "a6297fb5d835acec850b101c96dcfa930f6736be7faf3c4be66d2e34fc4693e3",
+    "fixtures/impact/case-a/approval-policy.txt": "a2802d83b15d7d84f2e60e00c46c5f335365962910dcd28bc271daf40e3f4d6f",
+    "fixtures/impact/case-a/claim.txt": "b44d7a45b52f31bd17a4b37e162c8ad74aae0847dbb130772aff74a963f90262",
+    "fixtures/impact/case-a/payroll-supplement.csv": "52cc0bb52815523c82877aca188e8aa8dcf1e87096523225c5237e909f527d59",
+    "fixtures/impact/case-a/payroll.csv": "36d23308f6520e522e2e046a5e8db1f68d94d40b422d57616ce186bb5f3423f7",
+    "fixtures/impact/case-a/timesheets.csv": "eda36ef881ece79b615c4e29940b80195ed1871707121f16ecd15075816c1386",
+    "fixtures/impact/case-b/approval-policy.txt": "c3e0b61f0d03b02a0e8ad3234fce26f2cb73c99240047d8f0fba98a1a60ce8ec",
+    "fixtures/impact/case-b/claim.txt": "59704b3b29aefb240a452d7e0b63bac21a3594c5bdf371868b43ad3179b2aa4c",
+    "fixtures/impact/case-b/payroll-supplement.csv": "ae0a539665049f99f77c43ef819ba99ee71703cf08f6abf5b6b50d9ef167f962",
+    "fixtures/impact/case-b/payroll.csv": "15ab8687bedbab7c542abaf7f4b19a8aebfa945f65335e3fb833faab587d6928",
+    "fixtures/impact/case-b/timesheets.csv": "8891dfc4b3aa094e00a9e4b873ed37f74dd4981f8b2286e8c6b950eb2b37a80b"
+  },
+  "gateTest": {
+    "file": "src/intelligence.test.ts",
+    "expectedPassages": 42,
+    "mockAdapter": true
+  }
+}
