@@ -1,4 +1,6 @@
-# CaseWeave AI
+# Firmweave and CaseWeave AI
+
+**Firmweave** gives each department an AI assistant with access to approved files. Finance can share a checked total while keeping its source rows in its workspace. Open the [live Firmweave demo](https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html) in Chrome Desktop and choose **Try the sample company**. The [judge walkthrough](docs/FIRMWEAVE_DEMO.md) explains how to try it.
 
 CaseWeave helps workplace investigators compare sensitive records, reconcile overtime hours and prepare a report with source citations. It runs in Chrome Desktop. A case brings statements, agreements and payroll records into the same workspace.
 

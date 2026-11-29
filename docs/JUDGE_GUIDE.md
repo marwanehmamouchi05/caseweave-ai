@@ -1,6 +1,6 @@
 # Judge walkthrough
 
-Start with **Load demo case** in Chrome Desktop. The demo uses six fictional records. **Page help** gives the steps for each view. Next-step tips can be turned off on any page. Prepare the Chrome model before the AI portion. Manual source review, calculations and export work while the device prepares the model.
+Start with **Load demo case** in Chrome Desktop. The demo uses six fictional records and opens without a sign-in. **Page help** gives the steps for each view. Next-step tips can be turned off on any page. Prepare the Chrome model before the AI portion. Manual source review, calculations and export work while the device prepares the model. [Open the judge build](https://main.d3w4ijk6g2x80p.amplifyapp.com/)
 
 | Step | What to do | What to look for |
 | --- | --- | --- |
@@ -17,4 +17,4 @@ If Nano needs a download, select **Prepare on-device model** in Case intelligenc
 
 Open **More tools → Data workbench** and select **Try example**. The fictional expenses include a repeated ID, a blank record and a record with a missing field. Look at physical source line 7 in **Data quality**. Under **Analyze columns**, select `amount` and `entry_id`, then run the analysis. The four usable entries total 326 and the repeated ID points to lines 3 and 4. Review **Cleaned copy**, authorize omission of the irregular record and save. The output keeps both repeated entries and carries the source line of each row. [Synthetic large-file benchmark](evidence/csv-2026-11-20/README.md)
 
-Local install and app configuration are in the [README](../README.md). The judge-accessible build link is pending owner authorization and a domain attestation check.
+For local install and app configuration, see the [README](../README.md).

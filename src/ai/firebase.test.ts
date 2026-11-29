@@ -163,6 +163,64 @@ it("blocks generation if SDK initialization returns while the model is still dow
   vi.unstubAllEnvs();
 });
 
+it("blocks an unavailable private model and dispatches only the public prompt through hybrid inference", async () => {
+  vi.stubEnv("VITE_FIREBASE_API_KEY", "test");
+  vi.stubEnv("VITE_FIREBASE_PROJECT_ID", "test");
+  vi.stubEnv("VITE_FIREBASE_APP_ID", "test");
+  vi.stubEnv("VITE_APPCHECK_SITE_KEY", "test");
+  vi.stubEnv("VITE_APPCHECK_DEBUG", "false");
+  vi.stubGlobal("LanguageModel", {
+    create: vi.fn(),
+    availability: vi.fn().mockResolvedValue("unavailable"),
+  });
+  vi.resetModules();
+  const { firebaseAdapter } = await import("./firebase");
+  try {
+    await expect(
+      firebaseAdapter.run("local", "PRIVATE-CANARY"),
+    ).rejects.toThrow("No protected prompt was submitted");
+    expect(state.init).not.toHaveBeenCalled();
+    expect(state.generate).not.toHaveBeenCalled();
+    await firebaseAdapter.run("hybrid", "Fixed public guidance");
+    expect(state.init).not.toHaveBeenCalled();
+    expect(state.generate).toHaveBeenCalledTimes(1);
+    expect(state.generate.mock.calls[0][0]).toBe("Fixed public guidance");
+    expect(state.params.map(({ mode }) => mode)).toEqual([
+      "ONLY_ON_DEVICE",
+      "PREFER_ON_DEVICE",
+    ]);
+  } finally {
+    vi.unstubAllEnvs();
+  }
+});
+
+it("finishes hybrid initialization before generating when Chrome reports the model available", async () => {
+  vi.stubEnv("VITE_FIREBASE_API_KEY", "test");
+  vi.stubEnv("VITE_FIREBASE_PROJECT_ID", "test");
+  vi.stubEnv("VITE_FIREBASE_APP_ID", "test");
+  vi.stubEnv("VITE_APPCHECK_SITE_KEY", "test");
+  vi.stubEnv("VITE_APPCHECK_DEBUG", "false");
+  vi.resetModules();
+  const { firebaseAdapter } = await import("./firebase");
+  let release!: () => void;
+  state.init.mockImplementationOnce(
+    () =>
+      new Promise<void>((resolve) => {
+        release = resolve;
+      }),
+  );
+  const request = firebaseAdapter.run("hybrid", "Fixed public guidance");
+  try {
+    await vi.waitFor(() => expect(state.init).toHaveBeenCalledOnce());
+    expect(state.generate).not.toHaveBeenCalled();
+  } finally {
+    release?.();
+    await request;
+    vi.unstubAllEnvs();
+  }
+  expect(state.generate).toHaveBeenCalledOnce();
+});
+
 it("checks cloud dispatch after async SDK loading and before sending the prompt", async () => {
   vi.stubEnv("VITE_FIREBASE_API_KEY", "test");
   vi.stubEnv("VITE_FIREBASE_PROJECT_ID", "test");

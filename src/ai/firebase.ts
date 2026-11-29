@@ -6,7 +6,12 @@ export interface InferenceResult {
 export interface InferenceOptions {
   structured?: boolean;
   signal?: AbortSignal;
-  task?: "evidence" | "comparisons" | "page-help";
+  task?:
+    | "evidence"
+    | "comparisons"
+    | "page-help"
+    | "firm-blueprint"
+    | "firm-finding";
   beforeDispatch?: () => Promise<void>;
 }
 export interface InferenceAdapter {
@@ -109,8 +114,40 @@ async function loadModel(mode: Mode, options?: InferenceOptions) {
     });
     initialized = true;
   }
+  const firmSchema =
+    options?.task === "firm-blueprint"
+      ? Schema.object({
+          properties: {
+            summary: Schema.string(),
+            assistants: Schema.array({
+              maxItems: 8,
+              items: Schema.object({
+                properties: { name: Schema.string(), tool: Schema.string() },
+              }),
+            }),
+          },
+        })
+      : options?.task === "firm-finding"
+        ? Schema.object({
+            properties: {
+              findings: Schema.array({
+                maxItems: 6,
+                items: Schema.object({
+                  properties: {
+                    text: Schema.string(),
+                    cites: Schema.array({
+                      maxItems: 4,
+                      items: Schema.integer(),
+                    }),
+                  },
+                }),
+              }),
+            },
+          })
+        : undefined;
   const schema =
-    options?.task === "evidence"
+    firmSchema ??
+    (options?.task === "evidence"
       ? Schema.object({
           properties: {
             items: Schema.array({
@@ -169,7 +206,7 @@ async function loadModel(mode: Mode, options?: InferenceOptions) {
                 }),
               },
             })
-          : undefined;
+          : undefined);
   const cacheKey = `${mode}:${options?.task ?? (options?.structured ? "legacy" : "plain")}`;
   const model =
     models.get(cacheKey) ??
@@ -204,6 +241,11 @@ async function prepare(
   progress?: (n: number) => void,
 ) {
   signal.throwIfAborted();
+  const status = await abortable(deviceAvailability(), signal);
+  if (status === "unavailable" || status === "unsupported / flag disabled")
+    throw new Error(
+      "Chrome reports that its on-device model is unavailable. No protected prompt was submitted.",
+    );
   await abortable(
     model.initializeDeviceModel((value) => {
       if (!signal.aborted && Number.isFinite(value))
@@ -238,10 +280,22 @@ export const firebaseAdapter: InferenceAdapter = {
     ]);
     const model = await loadModel(mode, { ...options, signal });
     if (mode === "local") await prepare(model, signal, progress);
-    if (mode === "hybrid")
-      void model.initializeDeviceModel().catch(() => {
-        /* Public task may fall back; never used for case content. */
-      });
+    if (mode === "hybrid") {
+      // Public guidance can run in the cloud while Chrome prepares the model.
+      // When local inference is ready, await initialization before generating.
+      const status = await abortable(deviceAvailability(), signal).catch(
+        (error) => {
+          signal.throwIfAborted();
+          if (error instanceof Error) return "unavailable";
+          throw error;
+        },
+      );
+      if (status === "available")
+        await abortable(model.initializeDeviceModel(), signal).catch(() => {
+          signal.throwIfAborted();
+          // Local initialization failed. Firebase can still handle public guidance.
+        });
+    }
     if (options?.beforeDispatch) await options.beforeDispatch();
     signal.throwIfAborted();
     const result = await abortable(

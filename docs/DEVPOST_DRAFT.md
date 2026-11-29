@@ -39,5 +39,10 @@ React, TypeScript, Vite, Firebase AI Logic and App Check, IndexedDB via Dexie, P
 
 The application and fictional records were built during the submission period. That work included the investigation workflow, exact payroll reconciliation, Firebase hybrid routing, the large CSV workbench and optional guidance. OpenAI Codex assisted with development. Third-party components are credited. [Submission-period work](WORK_SUMMARY.md)
 
-**Submission links pending**  
-Public source repository, judge-accessible app or test build, and public YouTube demo.
+**Public source**
+[CaseWeave AI on GitHub](https://github.com/marwanehmamouchi05/caseweave-ai)
+
+**Live judge build**
+Open the app in Chrome Desktop and choose **Load demo case**. The fictional case opens directly on the investigation. [Try CaseWeave AI](https://main.d3w4ijk6g2x80p.amplifyapp.com/)
+
+The public YouTube demo link is pending.

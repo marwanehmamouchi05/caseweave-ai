@@ -1,5 +1,115 @@
 # CaseWeave AI independent review
 
+## November 29 Firmweave design release
+
+The new dashboard shows department assistants, recent work and pending approvals. Finance reviewers can open an approval from Home and see the contributing rows next to the exact payload. The release preview retains no source rows in Legal's receipt.
+
+Amplify reported that the design build was deployed. On the public site, a Northlake request went from Home to Finance review. Finance saw three contributing rows and approved 60,000. Legal's receipt showed the amount and confirmed that no source material was shared. The updated test also checks that the approval screen fits a 390 px phone viewport. Type checking, lint, 69 unit tests, the Chrome workflows and two production offline checks passed.
+
+The Devpost story and links are prepared in plain English. The Devpost draft editor requires a public demo video URL to save the changes.
+
+## November 29 Firmweave public deployment
+
+The verified `Firmweave_Judge_Build.zip` was deployed to the existing Amplify `main` branch. Amplify reported Deployed. The public page opened in desktop Chrome with both AI checks enabled.
+
+- **Private:** Firebase returned `on_device`. The fictional handbook check passed with five working days, the team lead and a citation to passage 1.
+- **Public cloud:** Firebase returned `in_cloud` for the fixed public guidance question from the deployed origin, verifying App Check for that request.
+- **Automatic routing:** With Nano available in desktop Chrome, the automatic public check returned `on_device`.
+- **Handoff:** Finance previewed the fictional Northlake balance of 60,000 and three contributing rows. Legal received the approved amount and a receipt showing that no source material was shared.
+- **Disposable Chrome:** The command-line browser did not reach the hosted verification workflow. Automatic cloud fallback on an unsupported device still needs a hosted success run.
+
+[Public Firmweave judge URL](https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html)
+
+## November 29 Firmweave judge rehearsal
+
+| Check | Observed result |
+| --- | --- |
+| Production private inference | Desktop Chrome showed `on_device`. The fictional handbook verification reproduced the expected five working days and team-lead answer with a cited passage. |
+| Explicit public cloud check | Firebase returned `in_cloud` in desktop Chrome using the local development App Check configuration. The production loopback run was rejected with HTTP 401 and an invalid App Check token. |
+| Fallback without Nano | The disposable headless browser reported the model unavailable. The private check sent zero generation POSTs. The fixed public prompt attempted one fallback generation POST, blocked by the browser's network access. Captured outbound bodies contained no fictional handbook marker. |
+| Finance release | The browser test verified the preview showed Legal as the recipient and three contributing rows. Legal's receipt showed the approved 60,000, while the source file, row count and company totals stayed out of the recipient view. |
+| Regression checks | Type checking, lint, 69 unit tests, 22 browser tests, two production offline tests, build and artifact scanner controls passed. |
+| Hosted deployment | The current AWS CLI identity received `AccessDeniedException` from `CreateDeployment`. Chrome reached AWS sign-in. No deployment succeeded through that identity. |
+
+The judge-origin preflight first needs a deployment-capable AWS session. Test the deployed build with the reCAPTCHA Enterprise key registered for its production hostname, then repeat the private and both public checks. Keep App Check enforced and the development token out of the deployable build. [Firebase App Check configuration](https://firebase.google.com/docs/app-check/web/recaptcha-enterprise-provider)
+
+## November 29 Firmweave desktop verification
+
+| Workflow | Observed result on the local production candidate |
+| --- | --- |
+| Private Firebase inference | After the prompt change, the fictional handbook verification passed twice, then passed again on the final build with SDK route `on_device`. It cited passage 1 of the People handbook and gave the correct deadline and recipient. The previous prompt passed in the HR workflow and failed one built-in verification. |
+| Public Firebase guidance | The fixed, public-only prompt returned a live response with SDK route `on_device`. |
+| Custom company setup | The corrected on-device draft proposed Client Services with Client onboarding, Operations with Project review and HR with Policy Q&A for a fictional marketing agency. All three started with zero assigned files. |
+| Regression checks | Type checking, lint, 69 unit tests, 22 browser tests, two production offline tests and the production build and scanner passed. |
+| Publication and pilot | Public judge-origin testing, cloud fallback for the current Firmweave build, and independent user outcomes are pending. Department permissions apply within one browser workspace. |
+
+Testing used fictional or public input. The existing hosted CaseWeave site has a separate verification history. The configured AWS CLI identity lacked permission to read the Amplify app with `amplify:GetApp` during the release preflight.
+
+## Firmweave deployment candidate preflight
+
+The production ZIP was extracted and served over loopback with the same four Amplify response headers. The smoke test opened the Legal timeline and Finance dashboard, observed zero browser JavaScript errors or CSP violations, confirmed the Firebase diagnostic was enabled, and reloaded Firmweave offline. The preflight initially exposed Zod's optional runtime code-generation probe. Both app entry points now opt into its runtime validator and the hosting policy remains strict.
+
+The source archive rebuilt all 31 production files byte-for-byte with the existing pinned dependency tree. A fresh offline npm install could not complete because a registry package was absent from the sandbox cache. Typecheck, lint, 69 unit tests, 22 browser tests, two production offline tests, build, scanner controls and the archive integrity checks passed.
+
+The configured host simulation reported Chrome device model unavailable, zero private generation POSTs, no synthetic handbook marker in observed outbound bodies, and no recorded CSP violation. Public guidance timed out without an observed generation POST. The updated build and source are ready for a permitted deployment rehearsal. Successful inference, real hosted App Check, public source and video publication, and submission remain pending.
+
+## Firmweave technical verification
+
+The private route now fails explicitly when Chrome reports the device model unavailable. The public hybrid route waits for initialization when a local model is ready, and proceeds without waiting for a model download when it is unavailable. Firmweave can verify the private route using a fictional handbook question and an exact answer-plus-citation check. The opt-in browser runner records sanitized timing, SDK route, generation-request counts and the outbound fixture check.
+
+Typecheck, lint, 69 unit tests, 22 browser tests, two production offline tests, build and both debug-token scan controls passed. In disposable Chrome, the real development attempt observed zero private generation POSTs and no synthetic handbook marker in outbound bodies. The public action attempted one generation POST with no successful result. In the production preview, Chrome reported the model unavailable and the private check again had zero generation POSTs. Waiting for the public result timed out without an observed generation POST. No successful live Firmweave inference or public judge-origin attestation is claimed. [Technical verification steps](FIRMWEAVE_DEMO.md#verify-firebase-on-the-candidate)
+
+## Firmweave client-scoped release
+
+Legal can request a client balance and Finance can approve the previewed client-only amount or decline. The browser walkthrough verified that Legal received Northlake’s 60,000 balance and receipt. The company-wide 93,000 total and source rows stayed with Finance. A different client request was declined with no amount released. The existing company-total flow continues to work.
+
+Type checking, lint, 67 unit tests, production build, scanner controls, the client-scope workflow and both production offline tests passed. Live Nano results and independent reviewer results are still pending.
+
+## November 28 Firmweave judging improvements
+
+Firmweave now sends purpose-specific structured output constraints through the Firebase AI Logic SDK for Blueprint synthesis and cited findings. The existing app validation still checks the response and citation bounds. The private result indicates that the reviewer must validate the interpretation against its citations. A Finance handoff receipt displays the releasing and receiving departments, approved payload, timestamp and scope. The browser test checks that the receipt omits the billing source rows and component amounts.
+
+Type checking, lint, 67 unit tests, the production build and debug-token scan controls passed. The final browser suite passed 21 tests. Both production-only tests passed separately. Automated WCAG checks passed on Blueprint, Legal and sources, Finance, and Privacy and Access. An independent reviewer task is documented; no human pilot results are claimed.
+
+The live test used isolated headless and desktop Chrome with local model components present. Both reported Nano unavailable and made zero model POSTs. There is no new successful Firmweave inference result or hosted proof. [Judging evidence](FIRMWEAVE_JUDGING.md)
+
+## November 28 submission preparation
+
+Prepared `release/Firmweave_Submission_Package.zip` with the existing hashed hosting build, publication-ready source archive, Devpost draft, a 55-second English-captioned recording of the running workspace, and a sanitized live check. The recording exercises the fictional Blueprint, cited Legal timeline, Finance calculation, access denial and approved handoff. Type checking, lint, 67 unit tests, two targeted workflow tests, the targeted production offline test, and the build scanner and its controls passed.
+
+The dedicated Chrome profile reported the model unavailable. Neither AI action returned a successful response, and zero model POSTs were observed in the retry. A prepared Chrome run on the judge origin remains pending. Publication of source, hosting, video upload, and Devpost remain pending. [Firmweave submission draft](FIRMWEAVE_DEVPOST.md)
+
+## November 28 Firmweave demo candidate
+
+Firmweave is implemented at `/firmweave.html`. Aster Vale Group is a fictional company with six department assistants, a Company Blueprint, a cited Legal timeline, exact Finance totals, an access-denial demonstration and a previewed aggregate handoff. The existing CaseWeave remains available at the root.
+
+Type check, lint, 67 unit tests, 20 development browser tests, two separate production offline tests, production build and debug-token scanner controls passed. In disposable Chrome the configured private task was blocked with zero observed external inference POSTs and no synthetic marker in observed outbound requests. The fixed public request made one model POST and returned an error. A successful Firmweave model response on a prepared device and the judge origin remains to be verified during demo rehearsal. The build was packaged locally. [Demo and submission handoff](FIRMWEAVE_DEMO.md)
+
+## November 28 status audit
+
+Type check, lint, 62 unit tests, production build and the debug-token scan and its controls passed. Fresh development and production offline Playwright runs were blocked before browser assertions by localhost connection restrictions in this environment. The November 20 browser and offline passes below are historical.
+
+The public judge build showed the fictional 35 recorded, 15 paid and 20 hours to review, opened the original Clause 8 passage, and returned `in_cloud` for a fixed public checklist. The prepared-device Nano run and exact approved disclosure checks below are from November 20. GitHub `main` is public and matches the source commit in the Amplify manifest. Before this documentation update, all 78 source manifest entries and both release ZIP hashes matched.
+
+The public YouTube demo and final Devpost submission are unverified. The independent reviewer pilot has no completed results in the project records. Best Web/Chrome is the strongest prize target. Prioritize the English demo and submission, then collect reviewer results if participants are available. The deadline is **November 30 at 11:00 p.m. Casablanca time**. [Official rules](https://firebasehybridaihackathon.devpost.com/rules) · [Schedule](https://firebasehybridaihackathon.devpost.com/details/dates)
+
+## November 20 AWS launch and verification
+
+The published source built successfully with production App Check debug mode disabled. The production debug-token scan and scanner controls passed, and the offline Playwright spec passed in Chrome. The AWS Amplify ZIP contains the verified static build with the existing response headers. [Amplify manual deployment](https://docs.aws.amazon.com/amplify/latest/userguide/manual-deploys.html) · [Amplify custom headers](https://docs.aws.amazon.com/amplify/latest/userguide/setting-custom-headers.html)
+
+The signed-in AWS console identified the separately hosted TasteKey relay and its static IP. After owner confirmation, AWS reported successful deletion and release. Follow-up checks confirmed both resources were absent. Nodum was running with its disk and static IP attached.
+
+The reviewed static ZIP from commit `351aeeda2d5d2225133737f818536c76a7ab8397` was deployed manually to the separate CaseWeave Amplify app in US East (N. Virginia). The site is public and uses the existing Firebase Spark project. Google saved the assigned Amplify hostname on the existing reCAPTCHA Enterprise key. [Open the judge build](https://main.d3w4ijk6g2x80p.amplifyapp.com/)
+
+| Hosted check | Result |
+| --- | --- |
+| Public access and offline workflow | A new unsigned-in Chrome profile loaded the fictional case, traced the 20-hour finding to its source, downloaded a valid PDF and reopened the case after an offline reload. The CSV sample totaled 326 offline. The HTTPS site served its security headers and service worker. |
+| Production App Check and cloud inference | A fresh in-app browser without Nano observed two HTTP 200 reCAPTCHA Enterprise exchanges and zero debug exchanges. Firebase AI Logic returned `in_cloud` for the public checklist and for the approved fictional hour totals. Both successful AI requests carried App Check. |
+| Disclosure and protected processing | Approval made one AI request and sent the exact displayed payload. Rejection made zero AI requests. The browser without Nano reported that local analysis was unavailable and made zero AI requests for protected processing. |
+| On-device inference | On the same public URL, a prepared Chrome Desktop profile returned `on_device`, checked 13 of 13 selected passages across two comparison batches and suggested 11 review questions. |
+
+App Check rejected cloud calls from disposable Playwright Chrome profiles. Real cloud inference succeeded in regular Chrome and the fresh independent browser. Local AI requires a prepared Chrome profile. [Firebase's production App Check configuration](https://firebase.google.com/docs/app-check/web/recaptcha-enterprise-provider)
+
 ## November 20 submission audit
 
 **Ready to record and prepare the public handoff.** The current app, source package and English submission drafts are ready for owner review. A reviewer can start a case from Documents and the other case views. More tools closes when the user clicks outside. After cloud approval, the dialog offers to stop waiting and explains that the approved totals may already have been sent.
@@ -15,7 +125,7 @@
 
 The initial script still triggers a size advisory at about 559 kB minified. Live Nano depends on Chrome model availability. The two-million-row benchmark and investigation checks use fictional inputs. Human reviewer time and accuracy remain unmeasured. [Current screenshots and run records](evidence/submission-2026-11-20/README.md)
 
-The remaining work is to publish the public source after owner approval, provide and verify a judge-accessible build, record and publish the English demo, and confirm eligibility and submit in Devpost. The deadline is **November 30, 2026 at 2:00 p.m. PST / 11:00 p.m. Casablanca time**. [Submission checklist](HACKATHON_COMPLIANCE.md#before-submitting) · [Official rules](https://firebasehybridaihackathon.devpost.com/rules)
+The public source and judge build are now live. The remaining work is to record and publish the English demo, confirm eligibility and submit in Devpost. The deadline is **November 30, 2026 at 2:00 p.m. PST / 11:00 p.m. Casablanca time**. [Submission checklist](HACKATHON_COMPLIANCE.md#before-submitting) · [Official rules](https://firebasehybridaihackathon.devpost.com/rules)
 
 ## November 20 guided workspace
 

@@ -3,6 +3,11 @@ import react from "@vitejs/plugin-react";
 import { createHash } from "node:crypto";
 export default defineConfig(({ mode }) => ({
   envPrefix: mode === "e2e" ? "CASEWEAVE_E2E_ONLY_" : "VITE_",
+  build: {
+    rollupOptions: {
+      input: { caseweave: "index.html", firmweave: "firmweave.html" },
+    },
+  },
   plugins: [
     react(),
     {
@@ -11,6 +16,7 @@ export default defineConfig(({ mode }) => ({
         const assets = [
           "/",
           "/index.html",
+          "/firmweave.html",
           ...Object.keys(bundle).map((name) => "/" + name),
         ];
         const version = createHash("sha256")
