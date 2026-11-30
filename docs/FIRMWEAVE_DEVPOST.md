@@ -24,11 +24,14 @@ The demo shows department permissions inside one browser workspace. The sample c
 
 1. Open the live app in Chrome Desktop. Choose **Try the sample company**, then **Approve and turn on**.
 2. Open **Legal**, expand **Department handoffs and access check**, and request the balance for **Northlake**.
-3. Go to **Home** and open the request under **Pending approvals**. Select **Preview aggregate release** and review the proof and release preview.
+3. Open **Finance → Department handoffs and access check → Preview aggregate release**. Check **three contributing rows**, **60,000** for Legal, and **0 source rows shared**.
 4. Approve the release and return to **Legal** to open the receipt.
 5. In **Privacy & Access**, select **Verify with fictional data** to test on-device AI on a supported device. Select **Try public guidance in cloud** to test cloud AI.
 
 ## Links
+
+- Submitted entry: https://devpost.com/software/caseweave-ai
+- Submitted demo video: https://youtu.be/XLrfVJV8RKM
 
 - Live demo: https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html
 - Source code: https://github.com/marwanehmamouchi05/caseweave-ai
