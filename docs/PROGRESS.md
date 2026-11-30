@@ -1,5 +1,9 @@
 # CaseWeave progress
 
+## November 30 Firmweave submission audit
+
+Firmweave is submitted under Web (Chrome). Verified the Devpost video link and reproduced the hosted Northlake release and receipt. [Submission audit](FINAL_REPORT.md#november-30-submission-audit)
+
 ## November 29 Firmweave design release
 
 Deployed the redesigned dashboard and split Finance approval preview. The public handoff verified that Legal received 60,000 with no source rows. [Release verification](FINAL_REPORT.md#november-29-firmweave-design-release)
