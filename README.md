@@ -1,6 +1,10 @@
 # Firmweave and CaseWeave AI
 
-**Firmweave** gives each department an AI assistant with access to approved files. Finance can share a checked total while keeping its source rows in its workspace. Open the [live Firmweave demo](https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html) in Chrome Desktop and choose **Try the sample company**. The [judge walkthrough](docs/FIRMWEAVE_DEMO.md) explains how to try it.
+**#BuildHybridAI 2026 · Web (Chrome)**
+
+[Devpost submission](https://devpost.com/software/caseweave-ai) · [Live workspace](https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html) · [1:20 demo video](https://youtu.be/XLrfVJV8RKM) · [Judge walkthrough](docs/FIRMWEAVE_DEMO.md)
+
+**Firmweave** gives each department an AI assistant with access to approved files. Finance can share a checked total while keeping its source rows in its workspace. Open the live workspace in Chrome Desktop and choose **Try the sample company**.
 
 CaseWeave helps workplace investigators compare sensitive records, reconcile overtime hours and prepare a report with source citations. It runs in Chrome Desktop. A case brings statements, agreements and payroll records into the same workspace.
 
@@ -13,7 +17,7 @@ npm ci
 npm run dev
 ```
 
-Open the printed local URL and choose **Load demo case**. The investigation opens with 35 recorded and 15 paid overtime hours from six fictional records. Follow the 20-hour difference back to the CSV rows, check Clause 8 and add a review note. The [judge walkthrough](docs/JUDGE_GUIDE.md) covers comparison, real local AI, privacy and report export.
+Open `/firmweave.html` on the printed local URL and choose **Try the sample company** for Firmweave. For CaseWeave, open the root URL and choose **Load demo case**. The investigation opens with 35 recorded and 15 paid overtime hours from six fictional records. Follow the 20-hour difference back to the CSV rows, check Clause 8 and add a review note. The [judge walkthrough](docs/JUDGE_GUIDE.md) covers comparison, real local AI, privacy and report export.
 
 Guided tips show a next step on each page. Choose **Turn off guided mode** to hide them, or re-enable **Show guided tips** in **More tools → Settings**. **Page help** opens instructions in any view. Choose **Explain with AI** for an explanation of those public instructions.
 
@@ -35,7 +39,7 @@ Workbench processing runs on the device outside the case evidence index. It requ
 4. For a private localhost test with App Check enforcement, register a development debug token in the Firebase Console. Set `VITE_APPCHECK_DEBUG=true` and the registered `VITE_APPCHECK_DEBUG_TOKEN` in `.env.local` only. Restart Vite. Keep the token private. Hosted testing needs domain-appropriate App Check configuration.
 5. In Chrome Desktop, follow Firebase's Nano requirements. Open **More tools → Privacy center**, select **Check device availability**, then **Prepare on-device model** if needed. Model delivery is managed by Chrome and the first download may take several minutes.
 
-The protected path runs only when Firebase reports `on_device`. The generic checklist may use the cloud when the device model is unavailable. Cloud help with case totals requires a separate, explicit approval. [Firebase Web setup](https://firebase.google.com/docs/ai-logic/hybrid/web/get-started), [supported models](https://firebase.google.com/docs/ai-logic/models), [supported devices](docs/SUPPORTED_DEVICES.md)
+The protected path runs only when Firebase reports `on_device`. The generic checklist may use the cloud when the device model is unavailable. In CaseWeave, cloud help with case totals requires a separate, explicit approval. Firmweave’s cloud guidance uses a fixed public prompt without workspace content. [Firebase Web setup](https://firebase.google.com/docs/ai-logic/hybrid/web/get-started), [supported models](https://firebase.google.com/docs/ai-logic/models), [supported devices](docs/SUPPORTED_DEVICES.md)
 
 ## Imports and reports
 
@@ -71,7 +75,7 @@ For the separate production offline test, set `CASEWEAVE_PRODUCTION_TEST=true` a
 
 ## Submission and limits
 
-The entry targets #BuildHybridAI 2026 Web/Chrome. See the [requirements matrix](docs/HACKATHON_COMPLIANCE.md), [submission draft](docs/DEVPOST_DRAFT.md) and [recording script](docs/VIDEO_SCRIPT.md). The [reviewer pilot](docs/IMPACT_EVALUATION.md) supports a comparison against a source-file workflow. Public repository, deployment, video publication and entry submission require owner authorization.
+The Firmweave entry was submitted to #BuildHybridAI 2026 under Web (Chrome). See the [submitted entry](https://devpost.com/software/caseweave-ai), [judge walkthrough](docs/FIRMWEAVE_DEMO.md) and [submission audit](docs/FINAL_REPORT.md#november-30-submission-audit). The earlier CaseWeave materials include a [requirements matrix](docs/HACKATHON_COMPLIANCE.md), [submission draft](docs/DEVPOST_DRAFT.md) and [recording script](docs/VIDEO_SCRIPT.md). The [reviewer pilot](docs/IMPACT_EVALUATION.md) supports a comparison against a source-file workflow. Public repository, deployment, video publication and entry submission require owner authorization.
 
 CaseWeave uses browser storage without app-level encryption. It supports human review of records and questions. Payroll totals describe the supplied rows. OCR, employment decisions and statutory analysis are outside the current product. No model training is performed.
 
