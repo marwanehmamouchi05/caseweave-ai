@@ -2,7 +2,7 @@
 
 **#BuildHybridAI 2026 · Web (Chrome)**
 
-[Devpost submission](https://devpost.com/software/caseweave-ai) · [Live workspace](https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html) · [1:20 demo video](https://youtu.be/XLrfVJV8RKM) · [Judge walkthrough](docs/FIRMWEAVE_DEMO.md)
+[Devpost submission](https://devpost.com/software/caseweave-ai) · [Live workspace](https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html) · [1:40 demo video](https://youtu.be/N7tYn45vVqU) · [Judge walkthrough](docs/FIRMWEAVE_DEMO.md)
 
 **Firmweave** gives each department an AI assistant with access to approved files. Finance can share a checked total while keeping its source rows in its workspace. Open the live workspace in Chrome Desktop and choose **Try the sample company**.
 
