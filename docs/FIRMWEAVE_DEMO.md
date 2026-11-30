@@ -2,7 +2,7 @@
 
 **Firmweave is a prototype for creating private department assistants from company documents and plain-English instructions.** The build includes CaseWeave at the original root and Firmweave at `/firmweave.html`.
 
-[Devpost submission](https://devpost.com/software/caseweave-ai) · [Live workspace](https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html) · [1:20 demo video](https://youtu.be/XLrfVJV8RKM)
+[Devpost submission](https://devpost.com/software/caseweave-ai) · [Live workspace](https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html) · [1:40 demo video](https://youtu.be/N7tYn45vVqU)
 
 ## Try the submitted workflow
 
