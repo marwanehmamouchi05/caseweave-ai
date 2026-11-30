@@ -1,5 +1,11 @@
 # CaseWeave AI independent review
 
+## November 30 submission audit
+
+Devpost showed **Submitted**, 5/5 submission steps complete, and **Web (Chrome)**. The project linked the hosted workspace, GitHub repository and Apache-2.0 license. The revised 1:20 demo survived reopening the submission editor and played in the in-app browser. The hosted Northlake workflow reproduced: Finance saw three contributing rows and approved 60,000, and Legal's receipt confirmed no source material was shared.
+
+[Devpost submission](https://devpost.com/software/caseweave-ai) · [Live workspace](https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html) · [1:20 demo video](https://youtu.be/XLrfVJV8RKM)
+
 ## November 29 Firmweave design release
 
 The new dashboard shows department assistants, recent work and pending approvals. Finance reviewers can open an approval from Home and see the contributing rows next to the exact payload. The release preview retains no source rows in Legal's receipt.
