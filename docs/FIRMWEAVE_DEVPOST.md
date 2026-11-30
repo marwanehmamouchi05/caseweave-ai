@@ -12,13 +12,13 @@ Teams often need an answer from another department. Legal might need one client'
 
 A company sets up assistants and chooses which files each one can use. Our demo uses a fictional company with six departments. HR answers questions from its handbook and cites the relevant passage. Legal builds a case timeline from its records. Finance checks billing totals against the source rows.
 
-Here is the main example. Legal asks for Northlake's unpaid balance. Finance sees the three rows behind the 60,000 total. The release preview shows the recipient, the exact total, and **0 source rows shared**. Legal gets the approved total and a receipt.
+Here is the main example. Legal asks for Northlake's unpaid balance. Finance sees the three rows behind the 60,000 total. The release preview shows the recipient, the exact total, and **0 source rows shared**. Legal receives the approved total and a receipt so it can prepare for the client call. Finance keeps the billing records.
 
 ## How we built it
 
 The web app stores the workspace in the browser. It checks an assistant's file permissions before looking up sources. Firebase AI Logic runs private requests with Gemini Nano on the device. A separate public guidance demo can run in the cloud with a fixed public prompt. Firebase App Check protects that route. Finance totals are calculated directly from the CSV.
 
-The demo shows department permissions inside one browser workspace. The sample company and its files are fictional.
+The demo shows department permissions inside one browser workspace. Use **Set up my company** to create your own assistants and assign PDF, TXT, or CSV files. The sample company and its files are fictional. The video shows the cited Gemini Nano handbook answer and the public cloud response from the hosted app.
 
 ## Try the demo
 
@@ -31,7 +31,7 @@ The demo shows department permissions inside one browser workspace. The sample c
 ## Links
 
 - Submitted entry: https://devpost.com/software/caseweave-ai
-- Submitted demo video: https://youtu.be/XLrfVJV8RKM
+- Submitted demo video: https://youtu.be/N7tYn45vVqU
 
 - Live demo: https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html
 - Source code: https://github.com/marwanehmamouchi05/caseweave-ai
