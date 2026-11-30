@@ -1,6 +1,18 @@
-# Firmweave demo and submission handoff
+# Firmweave judge walkthrough
 
 **Firmweave is a prototype for creating private department assistants from company documents and plain-English instructions.** The build includes CaseWeave at the original root and Firmweave at `/firmweave.html`.
+
+[Devpost submission](https://devpost.com/software/caseweave-ai) · [Live workspace](https://main.d3w4ijk6g2x80p.amplifyapp.com/firmweave.html) · [1:20 demo video](https://youtu.be/XLrfVJV8RKM)
+
+## Try the submitted workflow
+
+1. Open the live workspace in Chrome Desktop, choose **Try the sample company**, then **Approve and turn on**.
+2. Open **Legal → Department handoffs and access check**, enter **Northlake**, and select **Request client balance**.
+3. Open **Finance → Department handoffs and access check → Preview aggregate release**. Finance sees **three contributing rows** and **60,000** for Legal. The preview shows **0 source rows shared**.
+4. Select **Approve aggregate release**. Open **Legal → Department handoffs and access check → View release receipt** to verify the approved total and that no source material was shared.
+5. Open **Privacy & Access**. On a supported Chrome desktop, use **Check model** and **Prepare model** if needed, then **Verify with fictional data**. A successful run shows a handbook citation and `on_device`. **Try public guidance in cloud** verifies `in_cloud` with a fixed public prompt. **Try public guidance** allows automatic routing.
+
+Firmweave stores workspace data in the browser. Private AI requests use approved source passages with Gemini Nano on the device and stop when Nano is unavailable. The cloud route sends a fixed public question without workspace content. Department permissions are enforced inside the single-browser prototype.
 
 ## Open the release
 
@@ -29,7 +41,7 @@ The fictional multi-department enterprise has nine sample files and six assistan
 4. In Legal, request the balance for Northlake. Open it from Pending approvals on Home. In Finance, check the contributing rows and preview the 60,000 release. Approve it and open the receipt in Legal.
 5. Open **Privacy & Access** and show the local activity. Use **Try public guidance** only to demonstrate a route that actually returns a response. A supported device can use **Check model** and **Prepare model** before recording.
 
-## Verification
+## November 29 regression checks
 
 - Type checking and lint passed. 67 unit tests passed.
 - 20 development browser tests passed. The two production-only tests ran separately and passed.
@@ -37,7 +49,7 @@ The fictional multi-department enterprise has nine sample files and six assistan
 - The production build and positive and negative debug-token scanner controls passed. Firmweave reopened offline and calculated its dashboard. CaseWeave’s existing offline workflow also passed.
 - A separate configured-browser smoke check used a disposable Chrome profile and synthetic data. The private task was blocked with zero observed external model POSTs. No synthetic protected marker was found in the captured request URLs, headers or bodies. The public task made one model POST and returned an error. A successful Firmweave model response needs a prepared Chrome profile and working App Check on the approved judge origin.
 
-## Submission copy
+## Reproducing the AI checks
 
 ### Verify Firebase on the candidate
 
@@ -52,4 +64,4 @@ For request-level evidence, the opt-in `node scripts/verify-firmweave-live.mjs` 
 
 **What to claim:** This is a local browser prototype with in-app scoping and human-reviewed outputs. It supports document sources, deterministic timelines, a local billing dashboard and a single-workspace aggregate handoff. Confidential AI is wired for Firebase AI Logic on-device processing. The baseline release retains the existing CaseWeave investigation, export and privacy features.
 
-**Owner actions for the submission session:** Authorize publication of the reviewed source and hosting package. Rehearse the build in prepared Chrome and verify App Check on the actual judge origin. Record a demo using fictional inputs and only observed routes. Upload and submit the final links after approval. The public judges’ URL, public video, and Devpost receipt are pending.
+The November 30 audit confirmed the Devpost entry was submitted under Web (Chrome), the linked video was playable, and the Northlake handoff reproduced on the hosted app. [Submission audit](FINAL_REPORT.md#november-30-submission-audit)
